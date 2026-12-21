@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this insect pheromone & semiochemical TGAI reference catalog or species literature index, please cite it as below."
+title: "ECOPHERO 2026 Insect Pheromone & Semiochemical TGAI Reference Catalog (241 Active Ingredients & 130-Species Literature Index)"
+type: dataset
+authors:
+  - name: "Ecophero Technical Documentation Team"
+    affiliation: "Chongqing Botao Biotechnology Co., Ltd."
+    website: "https://ecophero.com"
+version: "2026.12"
+date-released: "2026-12-17"
+license: CC-BY-4.0
+doi: 10.5281/zenodo.25321284
+url: "https://ecophero.com/product"
+keywords:
+  - insect pheromones
+  - semiochemicals
+  - integrated pest management
+  - IPM
+  - mating disruption
+  - TGAI
+  - Codlemone
+  - 33956-49-9
+  - Tuta absoluta
+  - Trimedlure
+  - Ferrugineol
+  - Navel Orangeworm
+  - Spodoptera frugiperda
+  - Verbenone
+contact:
+  - name: "Ecophero Technical Desk"
+    email: "ecophero@jooe.com"
+    website: "https://ecophero.com/contact"

@@ -1,0 +1,76 @@
+# ECOPHERO 2026 Insect Pheromone & Semiochemical TGAI Reference Catalog
+
+[![Website](https://img.shields.io/badge/Portal-ecophero.com-163726)](https://ecophero.com)
+[![Catalog](https://img.shields.io/badge/Catalog-241%20TGAIs-2d7a4f)](https://ecophero.com/product)
+[![Insect Library](https://img.shields.io/badge/Insect%20Library-150%20Species%20%7C%20233%20Citations-2d7a4f)](https://ecophero.com/insects)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25321284.svg)](https://doi.org/10.5281/zenodo.25321284)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
+Open technical reference dataset published by **Ecophero** ([Chongqing Botao Biotechnology Co., Ltd.](https://ecophero.com), founded 2013), covering **241 catalog insect pheromone and semiochemical technical-grade active ingredients (TGAIs)** and a **130-species / 233-citation semiochemical literature index** supporting Integrated Pest Management (IPM), monitoring, mass trapping, and mating disruption.
+
+---
+
+## Included Files
+
+| File | Description |
+| --- | --- |
+| `ECOPHERO_2026_Pheromone_TGAI_Master_Catalog.csv` | Machine-readable table of all **241** public semiochemical TGAIs (Product No., CAS, IUPAC name, abbreviation, formula, MW, physical form, storage, GC-FID min purity, target pests, product/COA/TDS URLs) |
+| `ECOPHERO_2026_Pheromone_TGAI_Master_Catalog.xlsx` | 8-sheet filterable Excel workbook grouped by chemical class |
+| `ECOPHERO_2026_Pheromone_TGAI_Master_Catalog.pdf` | Printable 23-page master catalog PDF |
+| `ECOPHERO_TGAI_Supplier_Qualification_Pack.pdf` | 2-page B2B supplier qualification & analytical QC overview |
+| `ECOPHERO_130_Species_Semiochemical_Citations.json` | Structured JSON mapping **130 insect pest species** to **233 literature citations** (DOI / PubMed / PMC / Pherobase references) |
+| `CITATION.cff` | Standard academic citation metadata |
+
+---
+
+## Catalog Breakdown by Chemical Class (241 Active Ingredients)
+
+| Chemical Class | Count | Representative Commercial Compounds (CAS) |
+| --- | ---: | --- |
+| **Acetates** | 64 | `(E,Z,Z)-3,8,11-Tetradecatrienyl acetate` (`163041-94-9`), `Z9-14:Ac` (`16725-53-4`), `Z7-12:Ac` (`14959-86-5`), `Z7,Z11-16:Ac` (`52207-99-5`) |
+| **Alcohols** | 51 | **Codlemone** `(E,E)-8,10-Dodecadien-1-ol` (`33956-49-9`), **Ferrugineol** (`152045-16-4`), **Grandlure II** (`26532-23-0`) |
+| **Aldehydes** | 36 | `Z11-16:Ald` (`53939-28-9`), `Z11,Z13-16:Ald` (`71317-73-2`), **Grandlure III/IV** (`26532-24-1` / `26532-25-2`) |
+| **Other Esters** | 24 | **Pear Ester** `Ethyl (2E,4Z)-2,4-decadienoate` (`3025-30-7`) |
+| **Ketones** | 19 | `(-)-Verbenone` (`1196-01-6`), `4-Methylnonan-5-one` (`35900-26-6`) |
+| **Attractants & Others** | 47 | **Methyl Eugenol** (`93-15-2`), **Cue-lure** (`3572-06-3`), **Trimedlure** (`12002-53-8`), **Ceralure B1** (`EP00226`) |
+
+---
+
+## Featured Commercial TGAIs (Direct Specification & COA/TDS Links)
+
+| Product No. | CAS No. | Compound / Common Name | Role | Min Purity (GC-FID) | Primary Target Pest | Live Spec & COA/TDS |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `EP00120` | `33956-49-9` | `(E,E)-8,10-Dodecadien-1-ol` (**Codlemone**) | Sex pheromone | ≥ 90.0% | *Cydia pomonella* (Codling moth) | [View EP00120](https://ecophero.com/product/detail/277) |
+| `EP00039` | `163041-94-9` | `(E,Z,Z)-3,8,11-Tetradecatrienyl acetate` | Sex pheromone | ≥ 90.0% | *Tuta absoluta* (Tomato leafminer) | [View EP00039](https://ecophero.com/product/detail/196) |
+| `EP00027` | `53939-28-9` | `(Z)-11-Hexadecenal` (`Z11-16:Ald`) | Sex pheromone | ≥ 95.0% | *Helicoverpa armigera* / *H. zea* | [View EP00027](https://ecophero.com/product/detail/184) |
+| `EP00008` | `16725-53-4` | `(Z)-9-Tetradecenyl acetate` (`Z9-14:Ac`) | Sex pheromone | ≥ 95.0% | *Spodoptera frugiperda* (Fall armyworm) | [View EP00008](https://ecophero.com/product/detail/165) |
+| `EP00182` | `12002-53-8` | **Trimedlure** (4-/5-chloro isomers) | Male attractant | ≥ 95.0% | *Ceratitis capitata* (Medfly) | [View EP00182](https://ecophero.com/product/detail/339) |
+| `EP00226` | *(N/A)* | **Ceralure B1** (`ethyl cis-5-iodo-trans-2-methylcyclohexane-1-carboxylate`) | Male attractant | ≥ 90.0% | *Ceratitis capitata* (Medfly) | [View EP00226](https://ecophero.com/product/detail/401) |
+| `EP00149` | `152045-16-4` | `4-Methylnonan-5-ol` (**Ferrugineol**) | Aggregation pheromone | ≥ 95.0% | *Rhynchophorus ferrugineus* (Red palm weevil) | [View EP00149](https://ecophero.com/product/detail/306) |
+| `EP00109` | `71317-73-2` | `(Z,Z)-11,13-Hexadecadienal` | Sex pheromone | ≥ 90.0% | *Amyelois transitella* (Navel orangeworm) | [View EP00109](https://ecophero.com/product/detail/266) |
+| `EP00117` | `93-15-2` | **Methyl Eugenol** | Male attractant | ≥ 95.0% | *Bactrocera dorsalis* | [View EP00117](https://ecophero.com/product/detail/274) |
+| `EP00221` | `3572-06-3` | **Cue-lure** | Male attractant | ≥ 95.0% | *Zeugodacus cucurbitae* | [View EP00221](https://ecophero.com/product/detail/396) |
+| `EP00095` | `1196-01-6` | `(-)-Verbenone` | Anti-aggregation | ≥ 93.0% | Bark beetles | [View EP00095](https://ecophero.com/product/detail/252) |
+
+---
+
+## Technical Sourcing Guides & Portal Links
+
+- **Online 241-Compound TGAI Catalog**: https://ecophero.com/product
+- **150-Species Target Pest Library**: https://ecophero.com/insects
+- **Custom Synthesis & NDA OEM/ODM Technical Service**: https://ecophero.com/technical/service
+- **Codlemone & Orchard Mating Disruption Guide**: https://ecophero.com/news/detail/264
+- **Mediterranean Fruit Fly (Trimedlure & Ceralure B1) Guide**: https://ecophero.com/news/detail/265
+- **Red Palm Weevil (Ferrugineol) TGAI Guide**: https://ecophero.com/news/detail/266
+- **Navel Orangeworm Tree Nut TGAI Guide**: https://ecophero.com/news/detail/267
+- **Cotton IPM (Pink Bollworm & Boll Weevil) TGAI Guide**: https://ecophero.com/news/detail/268
+
+---
+
+## About Ecophero
+
+**Ecophero** is operated by **Chongqing Botao Biotechnology Co., Ltd.** (founded in 2013, Liangjiang New Area, Chongqing, China). Supported by a 26-person R&D department across our Chongqing and Weifang group production bases plus our Hanzhong partner facility, the same technical team manages route development, stereochemical (*Z/E* and chiral) control, GC-FID analytical validation, pilot scale-up, and production transfer. Customer formulations and custom isomer specifications are handled under NDA and kept outside the public catalog.
+
+- **Email**: `ecophero@jooe.com`
+- **Phone**: `+86-23-6139-8061`
+- **Website**: https://ecophero.com

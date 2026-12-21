@@ -1,0 +1,2418 @@
+{
+  "schemaVersion": 2,
+  "reviewedAt": "2026-12-15",
+  "scopeNote": "Exact compound-species relationships only. No formulation ratio, loading, release rate, field lifetime, or regulatory claim is inferred.",
+  "insects": [
+    {
+      "id": 208,
+      "latinName": "Spodoptera litura",
+      "evidence": [
+        {
+          "productSn": "EP00003",
+          "compound": "(Z,E)-9,11-Tetradecadienyl acetate",
+          "sourceTitle": "Key genes of the sex pheromone biosynthesis pathway in female moths are required for pheromone quality and possibly mediate olfactory plasticity in conspecific male moths in Spodoptera litura",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28741319/",
+          "sourceIdentifier": "PMID 28741319"
+        }
+      ]
+    },
+    {
+      "id": 209,
+      "latinName": "Spodoptera littoralis",
+      "evidence": [
+        {
+          "productSn": "EP00003",
+          "compound": "(Z,E)-9,11-Tetradecadienyl acetate",
+          "sourceTitle": "Behavioral responses of Spodoptera littoralis males to sex pheromone components and virgin females in wind tunnel",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24225930/",
+          "sourceIdentifier": "PMID 24225930; DOI 10.1007/BF02027947"
+        }
+      ]
+    },
+    {
+      "id": 210,
+      "latinName": "Spodoptera frugiperda",
+      "evidence": [
+        {
+          "productSn": "EP00035",
+          "compound": "(E)-7-Dodecenyl acetate",
+          "sourceTitle": "Isolation, identification, synthesis, and field evaluation of the sex pheromone of the Brazilian population of Spodoptera frugiperda",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16739025/",
+          "sourceIdentifier": "PMID 16739025; DOI 10.1007/s10886-006-9048-5"
+        },
+        {
+          "productSn": "EP00113",
+          "compound": "(Z)-10-Tetradecenyl acetate",
+          "sourceTitle": "Isolation, identification, synthesis, and field evaluation of the sex pheromone of the Brazilian population of Spodoptera frugiperda",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16739025/",
+          "sourceIdentifier": "PMID 16739025; DOI 10.1007/s10886-006-9048-5"
+        },
+        {
+          "productSn": "EP00014",
+          "compound": "(Z)-7-Dodecen-1-yl acetate",
+          "sourceTitle": "Isolation, identification, synthesis, and field evaluation of the sex pheromone of the Brazilian population of Spodoptera frugiperda",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16739025/",
+          "sourceIdentifier": "PMID 16739025; DOI 10.1007/s10886-006-9048-5"
+        },
+        {
+          "productSn": "EP00008",
+          "compound": "(Z)-9-Tetradecenyl acetate",
+          "sourceTitle": "Isolation, identification, synthesis, and field evaluation of the sex pheromone of the Brazilian population of Spodoptera frugiperda",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16739025/",
+          "sourceIdentifier": "PMID 16739025; DOI 10.1007/s10886-006-9048-5"
+        }
+      ]
+    },
+    {
+      "id": 211,
+      "latinName": "Spodoptera exigua",
+      "evidence": [
+        {
+          "productSn": "EP00140",
+          "compound": "(Z,E)-9,12-Tetradecadienyl acetate",
+          "sourceTitle": "Biosynthetic pathway for producing the sex pheromone component (Z,E)-9,12-tetradecadienyl acetate in moths involves a delta 12 desaturase",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/9230926/",
+          "sourceIdentifier": "PMID 9230926; DOI 10.1007/s000180050062"
+        }
+      ]
+    },
+    {
+      "id": 212,
+      "latinName": "Sesamia inferens",
+      "evidence": [
+        {
+          "productSn": "EP00026",
+          "compound": "(Z)-11-Hexadecen-1-ol",
+          "sourceTitle": "Reinvestigation of sex pheromone components and attractiveness of synthetic sex pheromone of the pink borer, Sesamia inferens Walker (Lepidoptera: Noctuidae) in Okinawa",
+          "sourceUrl": "https://www.jstage.jst.go.jp/article/aez/41/3/41_3_399/_article/-char/en",
+          "sourceIdentifier": "DOI 10.1303/aez.2006.399"
+        },
+        {
+          "productSn": "EP00028",
+          "compound": "(Z)-11-Hexadecenyl acetate",
+          "sourceTitle": "Reinvestigation of sex pheromone components and attractiveness of synthetic sex pheromone of the pink borer, Sesamia inferens Walker (Lepidoptera: Noctuidae) in Okinawa",
+          "sourceUrl": "https://www.jstage.jst.go.jp/article/aez/41/3/41_3_399/_article/-char/en",
+          "sourceIdentifier": "DOI 10.1303/aez.2006.399"
+        }
+      ]
+    },
+    {
+      "id": 213,
+      "latinName": "Mamestra brassicae",
+      "evidence": [
+        {
+          "productSn": "EP00028",
+          "compound": "(Z)-11-Hexadecenyl acetate",
+          "sourceTitle": "The regulation of delta11-desaturase gene expression in the pheromone gland of Mamestra brassicae (Lepidoptera; Noctuidae) during pheromonogenesis",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25796477/",
+          "sourceIdentifier": "PMID 25796477"
+        },
+        {
+          "productSn": "EP00178",
+          "compound": "Hexadecyl acetate",
+          "sourceTitle": "The regulation of delta11-desaturase gene expression in the pheromone gland of Mamestra brassicae (Lepidoptera; Noctuidae) during pheromonogenesis",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25796477/",
+          "sourceIdentifier": "PMID 25796477"
+        }
+      ]
+    },
+    {
+      "id": 214,
+      "latinName": "Helicoverpa zea",
+      "evidence": [
+        {
+          "productSn": "EP00027",
+          "compound": "(Z)-11-Hexadecenal",
+          "sourceTitle": "Pheromone biosynthetic pathways in the moths Helicoverpa zea and Helicoverpa assulta",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/12530203/",
+          "sourceIdentifier": "PMID 12530203; DOI 10.1016/S0965-1748(02)00055-3"
+        },
+        {
+          "productSn": "EP00011",
+          "compound": "(Z)-7-Hexadecenal",
+          "sourceTitle": "Pheromone biosynthetic pathways in the moths Helicoverpa zea and Helicoverpa assulta",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/12530203/",
+          "sourceIdentifier": "PMID 12530203; DOI 10.1016/S0965-1748(02)00055-3"
+        },
+        {
+          "productSn": "EP00004",
+          "compound": "(Z)-9-Hexadecenal",
+          "sourceTitle": "Pheromone biosynthetic pathways in the moths Helicoverpa zea and Helicoverpa assulta",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/12530203/",
+          "sourceIdentifier": "PMID 12530203; DOI 10.1016/S0965-1748(02)00055-3"
+        }
+      ]
+    },
+    {
+      "id": 215,
+      "latinName": "Helicoverpa assulta",
+      "evidence": [
+        {
+          "productSn": "EP00027",
+          "compound": "(Z)-11-Hexadecenal",
+          "sourceTitle": "Female sex pheromone of oriental tobacco budworm, Helicoverpa assulta: identification and field testing",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24254945/",
+          "sourceIdentifier": "PMID 24254945; DOI 10.1007/BF00994240"
+        },
+        {
+          "productSn": "EP00028",
+          "compound": "(Z)-11-Hexadecenyl acetate",
+          "sourceTitle": "Female sex pheromone of oriental tobacco budworm, Helicoverpa assulta: identification and field testing",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24254945/",
+          "sourceIdentifier": "PMID 24254945; DOI 10.1007/BF00994240"
+        },
+        {
+          "productSn": "EP00004",
+          "compound": "(Z)-9-Hexadecenal",
+          "sourceTitle": "Female sex pheromone of oriental tobacco budworm, Helicoverpa assulta: identification and field testing",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24254945/",
+          "sourceIdentifier": "PMID 24254945; DOI 10.1007/BF00994240"
+        }
+      ]
+    },
+    {
+      "id": 216,
+      "latinName": "Helicoverpa armigera",
+      "evidence": [
+        {
+          "productSn": "EP00027",
+          "compound": "(Z)-11-Hexadecenal",
+          "sourceTitle": "Comparative study of sex pheromone composition and biosynthesis in Helicoverpa armigera, H. assulta and their hybrid",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15857763/",
+          "sourceIdentifier": "PMID 15857763; DOI 10.1016/j.ibmb.2005.01.018"
+        },
+        {
+          "productSn": "EP00004",
+          "compound": "(Z)-9-Hexadecenal",
+          "sourceTitle": "Comparative study of sex pheromone composition and biosynthesis in Helicoverpa armigera, H. assulta and their hybrid",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15857763/",
+          "sourceIdentifier": "PMID 15857763; DOI 10.1016/j.ibmb.2005.01.018"
+        }
+      ]
+    },
+    {
+      "id": 217,
+      "latinName": "Athetis lepigone",
+      "evidence": [
+        {
+          "productSn": "EP00014",
+          "compound": "(Z)-7-Dodecen-1-yl acetate",
+          "sourceTitle": "Female sex pheromone of Athetis lepigone (Lepidoptera: Noctuidae): identification and field evaluation",
+          "sourceUrl": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jen.12413",
+          "sourceIdentifier": "DOI 10.1111/jen.12413"
+        },
+        {
+          "productSn": "EP00008",
+          "compound": "(Z)-9-Tetradecenyl acetate",
+          "sourceTitle": "Female sex pheromone of Athetis lepigone (Lepidoptera: Noctuidae): identification and field evaluation",
+          "sourceUrl": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jen.12413",
+          "sourceIdentifier": "DOI 10.1111/jen.12413"
+        }
+      ]
+    },
+    {
+      "id": 218,
+      "latinName": "Agrotis segetum",
+      "evidence": [
+        {
+          "productSn": "EP00017",
+          "compound": "(Z)-5-Decenyl acetate",
+          "sourceTitle": "Functional Evolution of a Multigene Family: Orthologous and Paralogous Pheromone Receptor Genes in the Turnip Moth, Agrotis segetum",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3795068/",
+          "sourceIdentifier": "PMCID PMC3795068; PMID 24130875; DOI 10.1371/journal.pone.0077345"
+        }
+      ]
+    },
+    {
+      "id": 219,
+      "latinName": "Agrotis ipsilon",
+      "evidence": [
+        {
+          "productSn": "EP00028",
+          "compound": "(Z)-11-Hexadecenyl acetate",
+          "sourceTitle": "Evolution of noctuid pheromone binding proteins: identification of PBP in the black cutworm moth, Agrotis ipsilon",
+          "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0965174801001722",
+          "sourceIdentifier": "DOI 10.1016/S0965-1748(01)00172-2"
+        },
+        {
+          "productSn": "EP00014",
+          "compound": "(Z)-7-Dodecen-1-yl acetate",
+          "sourceTitle": "Evolution of noctuid pheromone binding proteins: identification of PBP in the black cutworm moth, Agrotis ipsilon",
+          "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0965174801001722",
+          "sourceIdentifier": "DOI 10.1016/S0965-1748(01)00172-2"
+        },
+        {
+          "productSn": "EP00008",
+          "compound": "(Z)-9-Tetradecenyl acetate",
+          "sourceTitle": "Evolution of noctuid pheromone binding proteins: identification of PBP in the black cutworm moth, Agrotis ipsilon",
+          "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0965174801001722",
+          "sourceIdentifier": "DOI 10.1016/S0965-1748(01)00172-2"
+        }
+      ]
+    },
+    {
+      "id": 220,
+      "latinName": "Agrotis fucosa",
+      "evidence": [
+        {
+          "productSn": "EP00017",
+          "compound": "(Z)-5-Decenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 170; Agrotis fucosa entry"
+        }
+      ]
+    },
+    {
+      "id": 221,
+      "latinName": "Phyllonorycter ringoniella",
+      "evidence": [
+        {
+          "productSn": "EP00125",
+          "compound": "(E,Z)-4,10-Tetradecadienyl acetate",
+          "sourceTitle": "Field tests of synthetic sex pheromone of the apple leafminer moth, Phyllonorycter ringoniella",
+          "sourceUrl": "https://agris.fao.org/search/en/providers/122535/records/65df08d40f3e94b9e5d4336d",
+          "sourceIdentifier": "AGRIS record 65df08d40f3e94b9e5d4336d"
+        },
+        {
+          "productSn": "EP00113",
+          "compound": "(Z)-10-Tetradecenyl acetate",
+          "sourceTitle": "Field tests of synthetic sex pheromone of the apple leafminer moth, Phyllonorycter ringoniella",
+          "sourceUrl": "https://agris.fao.org/search/en/providers/122535/records/65df08d40f3e94b9e5d4336d",
+          "sourceIdentifier": "AGRIS record 65df08d40f3e94b9e5d4336d"
+        }
+      ]
+    },
+    {
+      "id": 222,
+      "latinName": "Paranthrene tabaniformis",
+      "evidence": [
+        {
+          "productSn": "EP00073",
+          "compound": "(E,Z)-3,13-Octadecadien-1-ol",
+          "sourceTitle": "Studies on identification and syntheses of insect pheromones XXII: sex pheromone of poplar twig clearwing moth Paranthrene tabaniformis—structure and synthesis",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24307107/",
+          "sourceIdentifier": "PMID 24307107; DOI 10.1007/BF01012346"
+        },
+        {
+          "productSn": "EP00126",
+          "compound": "(Z,Z)-3,13-Octadecadien-1-ol",
+          "sourceTitle": "Identification of Minor Sex Pheromone Components of the Poplar Clearwing Moth Paranthrene tabaniformis",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/17425119/",
+          "sourceIdentifier": "PMID 17425119; DOI 10.1515/znc-2007-1-223"
+        }
+      ]
+    },
+    {
+      "id": 224,
+      "latinName": "Lyonetia clerkella",
+      "evidence": [
+        {
+          "productSn": "EP00136",
+          "compound": "(14S)-14-Methyl-1-octadecene",
+          "sourceTitle": "Biological activity of (R)- and (S)-14-methyl-1-octadecene, as the chiral component of the sex pheromone of the peach leafminer moth, Lyonetia clerkella",
+          "sourceUrl": "https://www.jstage.jst.go.jp/article/aez1966/20/4/20_4_411/_article/-char/en",
+          "sourceIdentifier": "DOI 10.1303/aez.20.411"
+        }
+      ]
+    },
+    {
+      "id": 225,
+      "latinName": "Leucoptera malifoliella",
+      "evidence": [
+        {
+          "productSn": "EP00133",
+          "compound": "5,9-Dimethylheptadecane",
+          "sourceTitle": "Simple synthesis of 5,9-dimethylated long-chain alkanes, the sex pheromones of leaf miner moths",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11193420/",
+          "sourceIdentifier": "PMID 11193420; DOI 10.1271/bbb.64.2474"
+        },
+        {
+          "productSn": "EP00132",
+          "compound": "5,9-Dimethyloctadecane",
+          "sourceTitle": "Identification of a minor component of the sex pheromone of Leucoptera malifoliella (Lepidoptera, Lyonetiidae)",
+          "sourceUrl": "https://agris.fao.org/search/en/providers/122535/records/65df1fe44c5aef494fe002d5",
+          "sourceIdentifier": "DOI 10.1007/BF01014082"
+        }
+      ]
+    },
+    {
+      "id": 226,
+      "latinName": "Zeuzera pyrina",
+      "evidence": [
+        {
+          "productSn": "EP00085",
+          "compound": "(E,Z)-2,13-Octadecadienyl acetate",
+          "sourceTitle": "A convergent and highly efficient synthesis of (E,Z)-2,13-octadecadienyl acetate and (E,Z)-3,13-octadecadienyl acetate, components of the sex pheromone of the leopard moth Zeuzera pyrina, through sulfones",
+          "sourceUrl": "https://pubs.acs.org/doi/10.1021/ol990114j",
+          "sourceIdentifier": "DOI 10.1021/ol990114j"
+        },
+        {
+          "productSn": "EP00084",
+          "compound": "(E,Z)-3,13-Octadecadienyl acetate",
+          "sourceTitle": "A convergent and highly efficient synthesis of (E,Z)-2,13-octadecadienyl acetate and (E,Z)-3,13-octadecadienyl acetate, components of the sex pheromone of the leopard moth Zeuzera pyrina, through sulfones",
+          "sourceUrl": "https://pubs.acs.org/doi/10.1021/ol990114j",
+          "sourceIdentifier": "DOI 10.1021/ol990114j"
+        }
+      ]
+    },
+    {
+      "id": 227,
+      "latinName": "Holcocerus insularis",
+      "evidence": [
+        {
+          "productSn": "EP00074",
+          "compound": "(Z)-3-Tetradecenyl acetate",
+          "sourceTitle": "Sex pheromone of the carpenterworm, Holcocerus insularis (Lepidoptera, Cossidae)",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11421460/",
+          "sourceIdentifier": "PMID 11421460; DOI 10.1515/znc-2001-5-617"
+        }
+      ]
+    },
+    {
+      "id": 228,
+      "latinName": "Eogystia hippophaecolus",
+      "evidence": [
+        {
+          "productSn": "EP00040",
+          "compound": "(E)-3-Tetradecenyl acetate",
+          "sourceTitle": "Pheromone binding protein EhipPBP1 is highly enriched in the male antennae of the seabuckthorn carpenterworm and is binding to sex pheromone components",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5934486/",
+          "sourceIdentifier": "PMID 29755369; PMCID PMC5934486; DOI 10.3389/fphys.2018.00447"
+        },
+        {
+          "productSn": "EP00013",
+          "compound": "(Z)-7-Tetradecenyl acetate",
+          "sourceTitle": "Pheromone binding protein EhipPBP1 is highly enriched in the male antennae of the seabuckthorn carpenterworm and is binding to sex pheromone components",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5934486/",
+          "sourceIdentifier": "PMID 29755369; PMCID PMC5934486; DOI 10.3389/fphys.2018.00447"
+        }
+      ]
+    },
+    {
+      "id": 229,
+      "latinName": "Cossus cossus",
+      "evidence": [
+        {
+          "productSn": "EP00076",
+          "compound": "(Z)-3-Decenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 54; Cossus cossus entry"
+        },
+        {
+          "productSn": "EP00016",
+          "compound": "(Z)-5-Dodecen-1-yl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 54; Cossus cossus entry"
+        }
+      ]
+    },
+    {
+      "id": 230,
+      "latinName": "Scirpophaga incertulas",
+      "evidence": [
+        {
+          "productSn": "EP00027",
+          "compound": "(Z)-11-Hexadecenal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 126; Cork 1985(a)"
+        },
+        {
+          "productSn": "EP00004",
+          "compound": "(Z)-9-Hexadecenal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 126; Cork 1985(a)"
+        }
+      ]
+    },
+    {
+      "id": 231,
+      "latinName": "Plodia interpunctella",
+      "evidence": [
+        {
+          "productSn": "EP00147",
+          "compound": "(9Z,12E)-Tetradecadien-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 125; Kuwahara 1973"
+        },
+        {
+          "productSn": "EP00140",
+          "compound": "(Z,E)-9,12-Tetradecadienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 125; Kuwahara 1971(a)"
+        },
+        {
+          "productSn": "EP00052",
+          "compound": "trans-Anethole",
+          "sourceTitle": "Analysis of the insect-repelling mechanism of star anise extract and its major active compounds against Plodia interpunctella",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8994810/",
+          "sourceIdentifier": "PMCID PMC8994810; DOI 10.1007/s10068-022-01053-8; laboratory repellent bioassay against larvae, not a sex-pheromone relationship"
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "latinName": "Ostrinia furnacalis",
+      "evidence": [
+        {
+          "productSn": "EP00043",
+          "compound": "(E)-12-Tetradecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 136; Ando 1980(b)"
+        },
+        {
+          "productSn": "EP00023",
+          "compound": "Z-12-Tetradecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 136; Ando 1980(b)"
+        }
+      ]
+    },
+    {
+      "id": 233,
+      "latinName": "Maruca vitrata",
+      "evidence": [
+        {
+          "productSn": "EP00050",
+          "compound": "(E)-10-Hexadecenal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 134; Schlager 2015"
+        },
+        {
+          "productSn": "EP00048",
+          "compound": "(E,E)-10,12-Hexadecadien-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 134; Downham 2003"
+        },
+        {
+          "productSn": "EP00049",
+          "compound": "(E,E)-10,12-Hexadecadienal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 134; Adati 1999"
+        }
+      ]
+    },
+    {
+      "id": 234,
+      "latinName": "Homoeosoma nebulella",
+      "evidence": [
+        {
+          "productSn": "EP00027",
+          "compound": "(Z)-11-Hexadecenal",
+          "sourceTitle": "Sex pheromone of the European sunflower moth, Homoeosoma nebulellum (Den. & Schiff.) (Lepidoptera: Pyralidae)",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24257800/",
+          "sourceIdentifier": "PMID 24257800; DOI 10.1007/BF00983772"
+        },
+        {
+          "productSn": "EP00021",
+          "compound": "(Z)-13-Octadecenal",
+          "sourceTitle": "Sex pheromone of the European sunflower moth, Homoeosoma nebulellum (Den. & Schiff.) (Lepidoptera: Pyralidae)",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24257800/",
+          "sourceIdentifier": "PMID 24257800; DOI 10.1007/BF00983772"
+        },
+        {
+          "productSn": "EP00007",
+          "compound": "(Z)-9-Tetradecenal",
+          "sourceTitle": "Sex pheromone of the European sunflower moth, Homoeosoma nebulellum (Den. & Schiff.) (Lepidoptera: Pyralidae)",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24257800/",
+          "sourceIdentifier": "PMID 24257800; DOI 10.1007/BF00983772"
+        },
+        {
+          "productSn": "EP00001",
+          "compound": "(Z,E)-9,12-Tetradecadienal",
+          "sourceTitle": "Sex pheromone of the European sunflower moth, Homoeosoma nebulellum (Den. & Schiff.) (Lepidoptera: Pyralidae)",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24257800/",
+          "sourceIdentifier": "PMID 24257800; DOI 10.1007/BF00983772"
+        }
+      ]
+    },
+    {
+      "id": 235,
+      "latinName": "Etiella zinckenella",
+      "evidence": [
+        {
+          "productSn": "EP00110",
+          "compound": "(Z)-11-Tetradecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 124; Toth 1989(a)"
+        }
+      ]
+    },
+    {
+      "id": 236,
+      "latinName": "Ephestia elutella",
+      "evidence": [
+        {
+          "productSn": "EP00139",
+          "compound": "(Z,E)-9,12-Tetradecadien-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 123; Kuwahara 1973"
+        },
+        {
+          "productSn": "EP00140",
+          "compound": "(Z,E)-9,12-Tetradecadienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 123; Brady 1971(b)"
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "latinName": "Dioryctria abietella",
+      "evidence": [
+        {
+          "productSn": "EP00003",
+          "compound": "(Z,E)-9,11-Tetradecadienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 121; Lofstedt 1983"
+        },
+        {
+          "productSn": "EP00072",
+          "compound": "(Z,Z,Z,Z,Z)-3,6,9,12,15-Pentacosapentaene",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 121; Lofstedt 2012"
+        }
+      ]
+    },
+    {
+      "id": 239,
+      "latinName": "Conogethes punctiferalis",
+      "evidence": [
+        {
+          "productSn": "EP00050",
+          "compound": "(E)-10-Hexadecenal",
+          "sourceTitle": "Pheromone-Based Mating Disruption of Conogethes punctiferalis (Lepidoptera: Crambidae) in Chestnut Orchards",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38921160/",
+          "sourceIdentifier": "PMID 38921160; PMCID PMC11203852; DOI 10.3390/insects15060445"
+        },
+        {
+          "productSn": "EP00112",
+          "compound": "(Z)-10-Hexadecenal",
+          "sourceTitle": "Pheromone-Based Mating Disruption of Conogethes punctiferalis (Lepidoptera: Crambidae) in Chestnut Orchards",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38921160/",
+          "sourceIdentifier": "PMID 38921160; PMCID PMC11203852; DOI 10.3390/insects15060445"
+        },
+        {
+          "productSn": "EP00097",
+          "compound": "(Z)-9-Heptacosene",
+          "sourceTitle": "Field Confirmation of (Z)-9-Heptacosene and (3Z,6Z,9Z)-Tricosatriene as Key Sex Pheromone Components of Korean Conogethes punctiferalis Guenée (Lepidoptera: Crambidae)",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/36318509/",
+          "sourceIdentifier": "PMID 36318509; DOI 10.1093/jee/toac161"
+        },
+        {
+          "productSn": "EP00107",
+          "compound": "(Z,Z,Z)-3,6,9-Tricosatriene",
+          "sourceTitle": "Field Confirmation of (Z)-9-Heptacosene and (3Z,6Z,9Z)-Tricosatriene as Key Sex Pheromone Components of Korean Conogethes punctiferalis Guenée (Lepidoptera: Crambidae)",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/36318509/",
+          "sourceIdentifier": "PMID 36318509; DOI 10.1093/jee/toac161"
+        }
+      ]
+    },
+    {
+      "id": 240,
+      "latinName": "Cnaphalocrocis medinalis",
+      "evidence": [
+        {
+          "productSn": "EP00028",
+          "compound": "(Z)-11-Hexadecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, pp. 131-132; Ramachandran 1990"
+        },
+        {
+          "productSn": "EP00024",
+          "compound": "(Z)-11-Octadecen-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, pp. 131-132; Kawazu 2000, 2002"
+        },
+        {
+          "productSn": "EP00025",
+          "compound": "(Z)-11-Octadecenal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, pp. 131-132; Kawazu 2000, 2002"
+        },
+        {
+          "productSn": "EP00020",
+          "compound": "(Z)-13-Octadecen-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, pp. 131-132; Kawazu 2000, 2002"
+        },
+        {
+          "productSn": "EP00021",
+          "compound": "(Z)-13-Octadecenal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, pp. 131-132; Kawazu 2000, 2002"
+        }
+      ]
+    },
+    {
+      "id": 241,
+      "latinName": "Chilo suppressalis",
+      "evidence": [
+        {
+          "productSn": "EP00027",
+          "compound": "(Z)-11-Hexadecenal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 128; Nesbitt 1975(b)"
+        },
+        {
+          "productSn": "EP00021",
+          "compound": "(Z)-13-Octadecenal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 128; Ohta 1976"
+        },
+        {
+          "productSn": "EP00004",
+          "compound": "(Z)-9-Hexadecenal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 128; Tatsuki 1983"
+        }
+      ]
+    },
+    {
+      "id": 242,
+      "latinName": "Chilo sacchariphagus",
+      "evidence": [
+        {
+          "productSn": "EP00020",
+          "compound": "(Z)-13-Octadecen-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 127; Nesbitt 1980(a)"
+        },
+        {
+          "productSn": "EP00022",
+          "compound": "(Z)-13-Octadecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 127; Nesbitt 1980(a)"
+        }
+      ]
+    },
+    {
+      "id": 243,
+      "latinName": "Chilo infuscatellus",
+      "evidence": [
+        {
+          "productSn": "EP00026",
+          "compound": "(Z)-11-Hexadecen-1-ol",
+          "sourceTitle": "Odorant-binding proteins involved in sex pheromone and host-plant recognition of the sugarcane borer Chilo infuscatellus (Lepidoptera: Crambidae)",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/32542949/",
+          "sourceIdentifier": "PMID 32542949; DOI 10.1002/ps.5961"
+        }
+      ]
+    },
+    {
+      "id": 244,
+      "latinName": "Tuta absoluta",
+      "evidence": [
+        {
+          "productSn": "EP00039",
+          "compound": "(3E,8Z,11Z)-Tetradecatrienyl acetate",
+          "sourceTitle": "(3E,8Z,11Z)-3,8,11-tetradecatrienyl acetate, major sex pheromone component of the tomato pest Scrobipalpuloides absoluta",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/8733608/",
+          "sourceIdentifier": "PMID 8733608; DOI 10.1016/0968-0896(96)00007-7"
+        },
+        {
+          "productSn": "EP00055",
+          "compound": "(3E,8Z)-Tetradecadienyl acetate",
+          "sourceTitle": "A new and efficient synthesis of (3E,8Z,11Z)-tetradeca-3,8,11-trienyl acetate, the major sex pheromone component of the tomato leafminer Tuta absoluta",
+          "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0040403918314813",
+          "sourceIdentifier": "DOI 10.1016/j.tetlet.2018.12.040"
+        }
+      ]
+    },
+    {
+      "id": 245,
+      "latinName": "Phthorimaea operculella",
+      "evidence": [
+        {
+          "productSn": "EP00038",
+          "compound": "(E,Z)-4,7-Tridecadienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 35; Roelofs 1975(c)"
+        },
+        {
+          "productSn": "EP00037",
+          "compound": "(E,Z,Z)-4,7,10-Tridecatrienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 35; Persoons 1976(a,b)"
+        }
+      ]
+    },
+    {
+      "id": 246,
+      "latinName": "Pectinophora gossypiella",
+      "evidence": [
+        {
+          "productSn": "EP00010",
+          "compound": "(Z)-7,(E)-11-Hexadecadien-1-yl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 34; Bierl 1974"
+        },
+        {
+          "productSn": "EP00009",
+          "compound": "(Z,Z)-7,11-Hexadecadienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 34; Hummel 1973"
+        }
+      ]
+    },
+    {
+      "id": 247,
+      "latinName": "Dendrolimus superans",
+      "evidence": [
+        {
+          "productSn": "EP00069",
+          "compound": "(Z,E)-5,7-Dodecadienal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 140; Kong 2007(b); Klun 2000"
+        }
+      ]
+    },
+    {
+      "id": 248,
+      "latinName": "Dendrolimus spectabilis",
+      "evidence": [
+        {
+          "productSn": "EP00068",
+          "compound": "(Z,E)-5,7-Dodecadien-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 140; Dendrolimus spectabilis entry"
+        }
+      ]
+    },
+    {
+      "id": 249,
+      "latinName": "Dendrolimus punctatus",
+      "evidence": [
+        {
+          "productSn": "EP00068",
+          "compound": "(Z,E)-5,7-Dodecadien-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 140; Dendrolimus punctatus entry"
+        },
+        {
+          "productSn": "EP00155",
+          "compound": "(Z,E)-5,7-Dodecadienyl propionate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 140; Dendrolimus punctatus entry"
+        },
+        {
+          "productSn": "EP00071",
+          "compound": "(Z)-5-Dodecen-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 140; Dendrolimus punctatus entry"
+        }
+      ]
+    },
+    {
+      "id": 250,
+      "latinName": "Dendrolimus kikuchii",
+      "evidence": [
+        {
+          "productSn": "EP00068",
+          "compound": "(Z,E)-5,7-Dodecadien-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 140; Dendrolimus kikuchii entry"
+        }
+      ]
+    },
+    {
+      "id": 251,
+      "latinName": "Lobesia botrana",
+      "evidence": [
+        {
+          "productSn": "EP00123",
+          "compound": "(E,Z)-7,9-Dodecadienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 103; Lobesia botrana entry"
+        },
+        {
+          "productSn": "EP00099",
+          "compound": "(9Z)-Dodecen-1-ol Acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 103; Lobesia botrana entry"
+        }
+      ]
+    },
+    {
+      "id": 252,
+      "latinName": "Grapholita molesta",
+      "evidence": [
+        {
+          "productSn": "EP00122",
+          "compound": "(E)-8-Dodecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 99; Grapholita molesta entry"
+        },
+        {
+          "productSn": "EP00101",
+          "compound": "(Z)-8-Dodecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 99; Grapholita molesta entry"
+        },
+        {
+          "productSn": "EP00100",
+          "compound": "Z-8-Dodecen-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 99; Grapholita molesta entry"
+        }
+      ]
+    },
+    {
+      "id": 253,
+      "latinName": "Grapholita funebrana",
+      "evidence": [
+        {
+          "productSn": "EP00130",
+          "compound": "(E)-10-Dodecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 98; Grapholita funebrana entry"
+        },
+        {
+          "productSn": "EP00122",
+          "compound": "(E)-8-Dodecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 98; Grapholita funebrana entry"
+        },
+        {
+          "productSn": "EP00101",
+          "compound": "(Z)-8-Dodecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 98; Grapholita funebrana entry"
+        }
+      ]
+    },
+    {
+      "id": 254,
+      "latinName": "Cydia trasias",
+      "evidence": [
+        {
+          "productSn": "EP00120",
+          "compound": "(E,E)-8,10-Dodecadien-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 91; Cydia trasias entry"
+        },
+        {
+          "productSn": "EP00121",
+          "compound": "(E,E)-8,10-Dodecadienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 91; Cydia trasias entry"
+        }
+      ]
+    },
+    {
+      "id": 255,
+      "latinName": "Cydia pyrivora",
+      "evidence": [
+        {
+          "productSn": "EP00121",
+          "compound": "(E,E)-8,10-Dodecadienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 90; Cydia pyrivora entry"
+        }
+      ]
+    },
+    {
+      "id": 256,
+      "latinName": "Cydia pomonella",
+      "evidence": [
+        {
+          "productSn": "EP00120",
+          "compound": "(E,E)-8,10-Dodecadien-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 90; Cydia pomonella entry"
+        },
+        {
+          "productSn": "EP00171",
+          "compound": "Dodecan-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 90; Cydia pomonella entry"
+        },
+        {
+          "productSn": "EP00170",
+          "compound": "Tetradecan-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 90; Cydia pomonella entry"
+        },
+        {
+          "productSn": "EP00173",
+          "compound": "(E)-10-Dodecen-1-ol",
+          "sourceTitle": "A predicted sex pheromone receptor of codling moth Cydia pomonella detects the plant volatile pear ester",
+          "sourceUrl": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2014.00033/full",
+          "sourceIdentifier": "DOI 10.3389/fevo.2014.00033; Table 1 identifies CAS 35237-63-9 as a minor pheromone component"
+        }
+      ]
+    },
+    {
+      "id": 257,
+      "latinName": "Thaumatotibia leucotreta",
+      "evidence": [
+        {
+          "productSn": "EP00122",
+          "compound": "(E)-8-Dodecenyl acetate",
+          "sourceTitle": "Geographic variation in genetic composition, sexual communication and mating compatibility of the False Codling Moth, Thaumatotibia leucotreta for optimisation of area-wide control",
+          "sourceUrl": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2024.1360395/full",
+          "sourceIdentifier": "DOI 10.3389/fevo.2024.1360395"
+        },
+        {
+          "productSn": "EP00101",
+          "compound": "(Z)-8-Dodecenyl acetate",
+          "sourceTitle": "Geographic variation in genetic composition, sexual communication and mating compatibility of the False Codling Moth, Thaumatotibia leucotreta for optimisation of area-wide control",
+          "sourceUrl": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2024.1360395/full",
+          "sourceIdentifier": "DOI 10.3389/fevo.2024.1360395"
+        }
+      ]
+    },
+    {
+      "id": 259,
+      "latinName": "Archips breviplicanus",
+      "evidence": [
+        {
+          "productSn": "EP00047",
+          "compound": "(E)-11-Tetradecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 61; Archips breviplicanus entry"
+        },
+        {
+          "productSn": "EP00110",
+          "compound": "(Z)-11-Tetradecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 61; Archips breviplicanus entry"
+        }
+      ]
+    },
+    {
+      "id": 260,
+      "latinName": "Adoxophyes orana",
+      "evidence": [
+        {
+          "productSn": "EP00110",
+          "compound": "(Z)-11-Tetradecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 58; Adoxophyes orana entry"
+        },
+        {
+          "productSn": "EP00008",
+          "compound": "(Z)-9-Tetradecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 58; Adoxophyes orana entry"
+        }
+      ]
+    },
+    {
+      "id": 261,
+      "latinName": "Lymantria dispar",
+      "evidence": [
+        {
+          "productSn": "EP00094",
+          "compound": "(+)-DISPARLURE",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 222; (7R,8S)-(+)-isomer"
+        }
+      ]
+    },
+    {
+      "id": 263,
+      "latinName": "Hyphantria cunea",
+      "evidence": [
+        {
+          "productSn": "EP00151",
+          "compound": "(Z,Z)-1,3,6-cis-9,10-Epoxyheneicosatriene",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 229; Hyphantria cunea entry"
+        },
+        {
+          "productSn": "EP00154",
+          "compound": "(Z,Z)-3,6-cis-9,10-Epoxyheneicosadiene",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 229; Hyphantria cunea entry"
+        },
+        {
+          "productSn": "EP00138",
+          "compound": "(Z,Z)-9,12-Octadecadienal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 229; Hyphantria cunea entry"
+        },
+        {
+          "productSn": "EP00137",
+          "compound": "(Z,Z,Z)-9,12,15-Octadecatrienal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 229; Hyphantria cunea entry"
+        }
+      ]
+    },
+    {
+      "id": 264,
+      "latinName": "Ectropis obliqua",
+      "evidence": [
+        {
+          "productSn": "EP00153",
+          "compound": "(Z,Z)-3,9-(6S,7R)-6,7-Epoxyoctadecadiene",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 146; Ectropis obliqua entry"
+        },
+        {
+          "productSn": "EP00152",
+          "compound": "(Z,Z)-3,9-cis-6,7-Epoxynonadecadiene",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 146; Ectropis obliqua entry"
+        },
+        {
+          "productSn": "EP00018",
+          "compound": "(Z,Z,Z)-3,6,9-Octadecatriene",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 146; Ectropis obliqua entry"
+        }
+      ]
+    },
+    {
+      "id": 265,
+      "latinName": "Yponomeuta padella",
+      "evidence": [
+        {
+          "productSn": "EP00110",
+          "compound": "(Z)-11-Tetradecenyl acetate",
+          "sourceTitle": "A plant factory for moth pheromone production",
+          "sourceUrl": "https://www.nature.com/articles/ncomms4353",
+          "sourceIdentifier": "DOI 10.1038/ncomms4353"
+        }
+      ]
+    },
+    {
+      "id": 266,
+      "latinName": "Plutella xylostella",
+      "evidence": [
+        {
+          "productSn": "EP00026",
+          "compound": "(Z)-11-Hexadecen-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 19; Plutella xylostella entry"
+        },
+        {
+          "productSn": "EP00027",
+          "compound": "(Z)-11-Hexadecenal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 19; Plutella xylostella entry"
+        },
+        {
+          "productSn": "EP00028",
+          "compound": "(Z)-11-Hexadecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 19; Plutella xylostella entry"
+        }
+      ]
+    },
+    {
+      "id": 267,
+      "latinName": "Carposina sasakii",
+      "evidence": [
+        {
+          "productSn": "EP00106",
+          "compound": "Peachflure ((Z)-7-Eicosen-11-one)",
+          "sourceTitle": "Simple Synthesis of (Z)-7-Eicosen-11-one—the Sex Pheromone of Peach Fruit Moth",
+          "sourceUrl": "https://doi.org/10.6023/cjoc201401021",
+          "sourceIdentifier": "DOI 10.6023/cjoc201401021"
+        }
+      ]
+    },
+    {
+      "id": 268,
+      "latinName": "Rhynchophorus ferrugineus",
+      "evidence": [
+        {
+          "productSn": "EP00149",
+          "compound": "4-Methylnonan-5-ol",
+          "sourceTitle": "Pheromone chirality of Asian palm weevils, Rhynchophorus ferrugineus and R. vulneratus",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24227415/",
+          "sourceIdentifier": "PMID 24227415; DOI 10.1007/BF02055104"
+        },
+        {
+          "productSn": "EP00148",
+          "compound": "4-Methylnonan-5-one",
+          "sourceTitle": "Pheromone chirality of Asian palm weevils, Rhynchophorus ferrugineus and R. vulneratus",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24227415/",
+          "sourceIdentifier": "PMID 24227415; DOI 10.1007/BF02055104"
+        }
+      ]
+    },
+    {
+      "id": 269,
+      "latinName": "Cylas formicarius",
+      "evidence": [
+        {
+          "productSn": "EP00019",
+          "compound": "(Z)-3-Dodecenyl (E)-2-butenoate",
+          "sourceTitle": "A New Type of Pheromone Formulation with Visual Stimulation for Control of Sweet Potato Weevil, Cylas formicarius",
+          "sourceUrl": "https://www.jstage.jst.go.jp/article/jjaez/48/2/48_2_87/_article/-char/en",
+          "sourceIdentifier": "DOI 10.1303/jjaez.2004.87"
+        }
+      ]
+    },
+    {
+      "id": 270,
+      "latinName": "Agrilus planipennis",
+      "evidence": [
+        {
+          "productSn": "EP00075",
+          "compound": "(Z)-3-Dodecen-12-olide",
+          "sourceTitle": "Attraction of Agrilus planipennis to a volatile pheromone: effects of release rate, host volatile, and trap placement",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22732623/",
+          "sourceIdentifier": "PMID 22732623; DOI 10.1603/EN11312"
+        }
+      ]
+    },
+    {
+      "id": 271,
+      "latinName": "Lasioderma serricorne",
+      "evidence": [
+        {
+          "productSn": "EP00142",
+          "compound": "(-)-Serricornin",
+          "sourceTitle": "Enantioselective synthesis of (-)-serricornin, a sex pheromone of a female cigarette beetle",
+          "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0957416600803626",
+          "sourceIdentifier": "DOI 10.1016/S0957-4166(00)80362-6"
+        },
+        {
+          "productSn": "EP00143",
+          "compound": "Serricornin (mixture of isomers)",
+          "sourceTitle": "Synthesis of (+/-)-Serricornin, a Sex Pheromone of Cigarette Beetle",
+          "sourceUrl": "https://www.jstage.jst.go.jp/article/bbb1961/43/9/43_9_2005/_article",
+          "sourceIdentifier": "DOI 10.1271/bbb1961.43.2005"
+        }
+      ]
+    },
+    {
+      "id": 272,
+      "latinName": "Bactrocera dorsalis",
+      "evidence": [
+        {
+          "productSn": "EP00117",
+          "compound": "1,2-Dimethoxy-4-(2-propenyl)-benzene",
+          "sourceTitle": "Pre-release consumption of methyl eugenol increases the mating competitiveness of sterile Bactrocera dorsalis males",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3014653/",
+          "sourceIdentifier": "PMID 20569140; PMCID PMC3014653; DOI 10.1673/031.010.0801"
+        }
+      ]
+    },
+    {
+      "id": 273,
+      "latinName": "Bactrocera cucurbitae",
+      "evidence": [
+        {
+          "productSn": "EP00221",
+          "compound": "Cue-lure",
+          "sourceTitle": "Effect of Lure Combination on Fruit Fly Surveillance Sensitivity",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6390102/",
+          "sourceIdentifier": "PMCID PMC6390102"
+        },
+        {
+          "productSn": "EP00222",
+          "compound": "Raspberry ketone",
+          "sourceTitle": "Effect of Lure Combination on Fruit Fly Surveillance Sensitivity",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6390102/",
+          "sourceIdentifier": "PMCID PMC6390102"
+        }
+      ]
+    },
+    {
+      "id": 275,
+      "latinName": "Riptortus clavatus",
+      "evidence": [
+        {
+          "productSn": "EP00041",
+          "compound": "(E)-2-Hexenyl (Z)-3-hexenoate",
+          "sourceTitle": "Interaction of aggregation pheromone components of the bean bug, Riptortus clavatus",
+          "sourceUrl": "https://doi.org/10.1303/aez.2005.643",
+          "sourceIdentifier": "DOI 10.1303/aez.2005.643"
+        },
+        {
+          "productSn": "EP00150",
+          "compound": "(E)-2-Hexenyl (E)-2-hexenoate",
+          "sourceTitle": "Interaction of aggregation pheromone components of the bean bug, Riptortus clavatus",
+          "sourceUrl": "https://doi.org/10.1303/aez.2005.643",
+          "sourceIdentifier": "DOI 10.1303/aez.2005.643"
+        },
+        {
+          "productSn": "EP00031",
+          "compound": "Tetradecyl isobutyrate",
+          "sourceTitle": "Interaction of aggregation pheromone components of the bean bug, Riptortus clavatus",
+          "sourceUrl": "https://doi.org/10.1303/aez.2005.643",
+          "sourceIdentifier": "DOI 10.1303/aez.2005.643"
+        }
+      ]
+    },
+    {
+      "id": 276,
+      "latinName": "Diaphorina citri",
+      "evidence": [
+        {
+          "productSn": "EP00116",
+          "compound": "Nonanal",
+          "sourceTitle": "The extraction and identification of active components of the sex pheromones of Asian citrus psyllid, Diaphorina citri",
+          "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S004835752300086X",
+          "sourceIdentifier": "DOI 10.1016/j.pestbp.2023.105421"
+        }
+      ]
+    },
+    {
+      "id": 285,
+      "latinName": "Chilo partellus",
+      "evidence": [
+        {
+          "productSn": "EP00027",
+          "compound": "(Z)-11-Hexadecenal",
+          "sourceTitle": "Electrophysiological and Behavioral Responses of Spotted Stem Borer, Chilo partellus, to Sex Pheromone Components and Their Blends",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/36920581/",
+          "sourceIdentifier": "PMID 36920581; DOI 10.1007/s10886-023-01419-0"
+        }
+      ]
+    },
+    {
+      "id": 286,
+      "latinName": "Mythimna loreyi",
+      "evidence": [
+        {
+          "productSn": "EP00014",
+          "compound": "(Z)-7-Dodecen-1-yl acetate",
+          "sourceTitle": "Investigation of Possible Sex Pheromone Components of Female Loreyi Leafworm, Acantholeucania loreyi (Duponchel) (Lepidoptera: Noctuidae) in Taiwan",
+          "sourceUrl": "https://citeseerx.ist.psu.edu/document?doi=12b30ad97ae96cb4e171fb1d622cf5d0ce6f0750&repid=rep1&type=pdf",
+          "sourceIdentifier": "Zoological Studies 41(2):188-193 (2002); Acantholeucania loreyi = Mythimna loreyi"
+        }
+      ]
+    },
+    {
+      "id": 287,
+      "latinName": "Cydalima perspectalis",
+      "evidence": [
+        {
+          "productSn": "EP00027",
+          "compound": "(Z)-11-Hexadecenal",
+          "sourceTitle": "Female sex pheromone components of the box tree pyralid, Glyphodes perspectalis, in Korea: Field test and development of film-type lure",
+          "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S1226861513000770",
+          "sourceIdentifier": "DOI 10.1016/j.aspen.2013.08.002; Glyphodes perspectalis = Cydalima perspectalis"
+        },
+        {
+          "productSn": "EP00045",
+          "compound": "(E)-11-Hexadecenal",
+          "sourceTitle": "Identification of sex pheromone components of the box tree pyralid, Glyphodes perspectalis",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/17885794/",
+          "sourceIdentifier": "PMID 17885794; DOI 10.1007/s10886-007-9356-4; Glyphodes perspectalis = Cydalima perspectalis"
+        }
+      ]
+    },
+    {
+      "id": 288,
+      "latinName": "Dioryctria resinosella",
+      "evidence": [
+        {
+          "productSn": "EP00008",
+          "compound": "(Z)-9-Tetradecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 122; Dioryctria resinosella entry"
+        }
+      ]
+    },
+    {
+      "id": 289,
+      "latinName": "Cryptophlebia batrachopa",
+      "evidence": [
+        {
+          "productSn": "EP00101",
+          "compound": "(Z)-8-Dodecenyl acetate",
+          "sourceTitle": "(Z)-8-dodecenyl acetate: the major component of the female sex pheromone of Cryptophlebia batrachopa, a Tortricid pest of macadamia in Malawi",
+          "sourceUrl": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1570-7458.1984.tb03355.x",
+          "sourceIdentifier": "DOI 10.1111/j.1570-7458.1984.tb03355.x"
+        }
+      ]
+    },
+    {
+      "id": 290,
+      "latinName": "Cydia splendana",
+      "evidence": [
+        {
+          "productSn": "EP00121",
+          "compound": "(E,E)-8,10-Dodecadienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 91; Cydia splendana entry"
+        }
+      ]
+    },
+    {
+      "id": 291,
+      "latinName": "Halyomorpha halys",
+      "evidence": [
+        {
+          "productSn": "EP00181",
+          "compound": "Murgantiol (mixed 10,11-epoxy-1-bisabolen-3-ols)",
+          "sourceTitle": "Discovery of the aggregation pheromone of the brown marmorated stink bug through the creation of stereoisomeric libraries of 1-bisabolen-3-ols",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24963992/",
+          "sourceIdentifier": "PMID 24963992; DOI 10.1021/np5003753"
+        }
+      ]
+    },
+    {
+      "id": 292,
+      "latinName": "Phyllocnistis citrella",
+      "evidence": [
+        {
+          "productSn": "EP00102",
+          "compound": "(7Z,11Z,13E)-Hexadeca-7,11,13-trienal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 11; Phyllocnistis citrella entry"
+        },
+        {
+          "productSn": "EP00104",
+          "compound": "(Z,Z)-7,11-Hexadecadienal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 11; Phyllocnistis citrella entry"
+        }
+      ]
+    },
+    {
+      "id": 295,
+      "latinName": "Synanthedon bicingulata",
+      "evidence": [
+        {
+          "productSn": "EP00090",
+          "compound": "3Z,13Z-Octadecadienyl Acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 48; Synanthedon bicingulata entry"
+        },
+        {
+          "productSn": "EP00084",
+          "compound": "(E,Z)-3,13-Octadecadienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 48; Synanthedon bicingulata entry"
+        }
+      ]
+    },
+    {
+      "id": 296,
+      "latinName": "Locusta migratoria",
+      "evidence": [
+        {
+          "productSn": "EP00030",
+          "compound": "4-Vinylanisole (4-methoxystyrene)",
+          "sourceTitle": "4-Vinylanisole is an aggregation pheromone in locusts",
+          "sourceUrl": "https://www.nature.com/articles/s41586-020-2610-4",
+          "sourceIdentifier": "DOI 10.1038/s41586-020-2610-4"
+        }
+      ]
+    },
+    {
+      "id": 297,
+      "latinName": "Loxostege sticticalis",
+      "evidence": [
+        {
+          "productSn": "EP00047",
+          "compound": "(E)-11-Tetradecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 136; Loxostege sticticalis entry"
+        }
+      ]
+    },
+    {
+      "id": 298,
+      "latinName": "Dendroctonus pseudotsugae",
+      "evidence": [
+        {
+          "productSn": "EP00237",
+          "compound": "Frontalin",
+          "sourceTitle": "MCOL, frontalin, and ethanol: A potential operational trap lure for Douglas-fir beetle in British Columbia",
+          "sourceUrl": "https://research.fs.usda.gov/treesearch/43858",
+          "sourceIdentifier": "USFS Treesearch 43858"
+        }
+      ]
+    },
+    {
+      "id": 299,
+      "latinName": "Anthonomus grandis",
+      "evidence": [
+        {
+          "productSn": "EP00092",
+          "compound": "(Z)-2-(3,3-Dimethylcyclohexylidene)ethanol (Grandlure II)",
+          "sourceTitle": "The Identification of Boll Weevil, Anthonomus grandis grandis, Genes Involved in Pheromone Production and Pheromone Biosynthesis",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8540235/",
+          "sourceIdentifier": "PMID 34680662; PMCID PMC8540235; DOI 10.3390/insects12100893"
+        },
+        {
+          "productSn": "EP00081",
+          "compound": "(Z)-2-(3,3-Dimethylcyclohexylidene)acetaldehyde (Grandlure III)",
+          "sourceTitle": "The Identification of Boll Weevil, Anthonomus grandis grandis, Genes Involved in Pheromone Production and Pheromone Biosynthesis",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8540235/",
+          "sourceIdentifier": "PMID 34680662; PMCID PMC8540235; DOI 10.3390/insects12100893"
+        },
+        {
+          "productSn": "EP00093",
+          "compound": "(E)-2-(3,3-Dimethylcyclohexylidene)acetaldehyde (Grandlure IV)",
+          "sourceTitle": "The Identification of Boll Weevil, Anthonomus grandis grandis, Genes Involved in Pheromone Production and Pheromone Biosynthesis",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8540235/",
+          "sourceIdentifier": "PMID 34680662; PMCID PMC8540235; DOI 10.3390/insects12100893"
+        }
+      ]
+    },
+    {
+      "id": 302,
+      "latinName": "Ostrinia nubilalis",
+      "evidence": [
+        {
+          "productSn": "EP00110",
+          "compound": "(Z)-11-Tetradecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 137; Ostrinia nubilalis entry"
+        },
+        {
+          "productSn": "EP00047",
+          "compound": "(E)-11-Tetradecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 137; Ostrinia nubilalis entry"
+        },
+        {
+          "productSn": "EP00046",
+          "compound": "(E)-11-Hexadecen-1-yl acetate",
+          "sourceTitle": "Pheromone Odorant Receptor Responses Reveal the Presence of a Cryptic, Redundant Sex Pheromone Component in the European Corn Borer, Ostrinia nubilalis",
+          "sourceUrl": "https://doi.org/10.1007/s10886-020-01196-0",
+          "sourceIdentifier": "PMID 32676764; DOI 10.1007/s10886-020-01196-0; behavioral substitute for the Z-strain minor component, not detected in female glands"
+        }
+      ]
+    },
+    {
+      "id": 303,
+      "latinName": "Euschistus heros",
+      "evidence": [
+        {
+          "productSn": "EP00215",
+          "compound": "Methyl (2E,4Z)-decadienoate",
+          "sourceTitle": "Food and humidity affect sex pheromone ratios in the stink bug, Euschistus heros",
+          "sourceUrl": "https://resjournals.onlinelibrary.wiley.com/doi/abs/10.1111/j.1365-3032.2007.00600.x",
+          "sourceIdentifier": "DOI 10.1111/j.1365-3032.2007.00600.x"
+        }
+      ]
+    },
+    {
+      "id": 304,
+      "latinName": "Piezodorus guildinii",
+      "evidence": [
+        {
+          "productSn": "EP00064",
+          "compound": "Methyl 2,6,10-trimethyltridecanoate",
+          "sourceTitle": "Synthesis and biological activity of methyl 2,6,10-trimethyldodecanoate and methyl 2,6,10-trimethyltridecanoate: male-produced sexual pheromones of stink bugs Euschistus heros and Piezodorus guildinii",
+          "sourceUrl": "https://doi.org/10.1023/A:1026433608967",
+          "sourceIdentifier": "DOI 10.1023/A:1026433608967"
+        }
+      ]
+    },
+    {
+      "id": 305,
+      "latinName": "Thaumetopoea processionea",
+      "evidence": [
+        {
+          "productSn": "EP00077",
+          "compound": "(Z,Z)-11,13-Hexadecadienyl acetate",
+          "sourceTitle": "Sex Pheromone of the Oak Processionary Moth Thaumetopoea processionea: Identification and Biological Activity",
+          "sourceUrl": "https://doi.org/10.1021/jf021035g",
+          "sourceIdentifier": "DOI 10.1021/jf021035g"
+        }
+      ]
+    },
+    {
+      "id": 306,
+      "latinName": "Sphenophorus levis",
+      "evidence": [
+        {
+          "productSn": "EP00061",
+          "compound": "2-Methyl-4-octanol",
+          "sourceTitle": "Synthesis of (S)-(+)-2-methyl-4-octanol: male-specific compound released by sugarcane weevil Sphenophorus levis",
+          "sourceUrl": "https://doi.org/10.1590/S0103-50532004000200028",
+          "sourceIdentifier": "DOI 10.1590/S0103-50532004000200028; preliminary indoor bioassay with the racemic mixture suggested aggregation of both sexes; natural male-emitted compound is the S enantiomer"
+        }
+      ]
+    },
+    {
+      "id": 307,
+      "latinName": "Tineola bisselliella",
+      "evidence": [
+        {
+          "productSn": "EP00145",
+          "compound": "(E,Z)-2,13-Octadecadienal",
+          "sourceTitle": "Comparison in vitro and in vivo efficiencies of three attractant products against webbing clothes moth Tineola bisselliella",
+          "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0022474X12000215",
+          "sourceIdentifier": "DOI 10.1016/j.jspr.2012.03.004"
+        },
+        {
+          "productSn": "EP00146",
+          "compound": "(E)-2-Octadecenal",
+          "sourceTitle": "Comparison in vitro and in vivo efficiencies of three attractant products against webbing clothes moth Tineola bisselliella",
+          "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0022474X12000215",
+          "sourceIdentifier": "DOI 10.1016/j.jspr.2012.03.004"
+        }
+      ]
+    },
+    {
+      "id": 308,
+      "latinName": "Argyresthia albistria",
+      "evidence": [
+        {
+          "productSn": "EP00014",
+          "compound": "(Z)-7-Dodecen-1-yl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 14; Argyresthia albistria entry"
+        },
+        {
+          "productSn": "EP00067",
+          "compound": "(Z)-7-Dodecen-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 14; Argyresthia albistria entry"
+        },
+        {
+          "productSn": "EP00008",
+          "compound": "(Z)-9-Tetradecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 14; Argyresthia albistria entry"
+        }
+      ]
+    },
+    {
+      "id": 309,
+      "latinName": "Sparganothis pilleriana",
+      "evidence": [
+        {
+          "productSn": "EP00119",
+          "compound": "(E)-9-Dodecen-1-yl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 82; Sparganothis pilleriana entry"
+        }
+      ]
+    },
+    {
+      "id": 310,
+      "latinName": "Parahypopta caestrum",
+      "evidence": [
+        {
+          "productSn": "EP00015",
+          "compound": "(Z)-5-Tetradecen-1-yl acetate",
+          "sourceTitle": "Identification of the Sex Pheromone of the Asparagus Moth, Parahypopta Caestrum (Lepidoptera, Cossidae)",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11399177/",
+          "sourceIdentifier": "PMID 38767818; PMCID PMC11399177; DOI 10.1007/s10886-024-01504-y"
+        }
+      ]
+    },
+    {
+      "id": 311,
+      "latinName": "Epiphyas postvittana",
+      "evidence": [
+        {
+          "productSn": "EP00129",
+          "compound": "(E)-11-Tetradecen-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 74; Epiphyas postvittana entry"
+        }
+      ]
+    },
+    {
+      "id": 312,
+      "latinName": "Choristoneura fumiferana",
+      "evidence": [
+        {
+          "productSn": "EP00086",
+          "compound": "(E)-11-Tetradecenal",
+          "sourceTitle": "Identification of tetradecene-11(E)al-1, principal sex pheromone of Choristoneura fumiferana",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/813881/",
+          "sourceIdentifier": "PMID 813881"
+        }
+      ]
+    },
+    {
+      "id": 313,
+      "latinName": "Planotortrix excessana",
+      "evidence": [
+        {
+          "productSn": "EP00131",
+          "compound": "(Z)-8-Tetradecen-1-yl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 80; Planotortrix excessana entry"
+        }
+      ]
+    },
+    {
+      "id": 315,
+      "latinName": "Chloridea virescens",
+      "evidence": [
+        {
+          "productSn": "EP00027",
+          "compound": "(Z)-11-Hexadecenal",
+          "sourceTitle": "Stored alcohol and fatty acid intermediates and the biosynthesis of sex pheromone aldehyde in the moth Chloridea virescens",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11043202/",
+          "sourceIdentifier": "PMID 38374478; PMCID PMC11043202"
+        }
+      ]
+    },
+    {
+      "id": 316,
+      "latinName": "Neoleucinodes elegantalis",
+      "evidence": [
+        {
+          "productSn": "EP00044",
+          "compound": "(E)-11-Hexadecen-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 134; Neoleucinodes elegantalis entry"
+        }
+      ]
+    },
+    {
+      "id": 318,
+      "latinName": "Phyllonorycter heegeriella",
+      "evidence": [
+        {
+          "productSn": "EP00131",
+          "compound": "(Z)-8-Tetradecen-1-yl acetate",
+          "sourceTitle": "Sex attractant, distribution and DNA barcodes for the Afrotropical leaf-mining moth Phyllonorycter melanosparta",
+          "sourceUrl": "https://mapress.com/zootaxa/2009/f/zt02281p067.pdf",
+          "sourceIdentifier": "Zootaxa 2281 (2009), Table 1, p. 56; first report Mozuraitis et al. 2000"
+        },
+        {
+          "productSn": "EP00162",
+          "compound": "Tetradecyl acetate",
+          "sourceTitle": "Sex attractant, distribution and DNA barcodes for the Afrotropical leaf-mining moth Phyllonorycter melanosparta",
+          "sourceUrl": "https://mapress.com/zootaxa/2009/f/zt02281p067.pdf",
+          "sourceIdentifier": "Zootaxa 2281 (2009), Table 1, p. 56; first report Mozuraitis et al. 2000"
+        },
+        {
+          "productSn": "EP00066",
+          "compound": "(Z)-8-Tetradecen-1-ol",
+          "sourceTitle": "Sex pheromones of Phyllonorycter acerifoliella and Ph. heegeriella and communication peculiarities in three species of leafmining moths",
+          "sourceUrl": "https://doi.org/10.1046/j.1570-7458.2000.00599.x",
+          "sourceIdentifier": "DOI 10.1046/j.1570-7458.2000.00599.x; identified from calling P. heegeriella females; attraction depended mainly on Z8-14:OAc with 14:OAc as synergist"
+        }
+      ]
+    },
+    {
+      "id": 319,
+      "latinName": "Campoletis chlorideae",
+      "evidence": [
+        {
+          "productSn": "EP00058",
+          "compound": "Tetradecanal",
+          "sourceTitle": "Sex pheromone communication in an insect parasitoid, Campoletis chlorideae Uchida",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9894188/",
+          "sourceIdentifier": "PMID 36442117; PMCID PMC9894188; DOI 10.1073/pnas.2215442119"
+        }
+      ]
+    },
+    {
+      "id": 320,
+      "latinName": "Anarsia lineatella",
+      "evidence": [
+        {
+          "productSn": "EP00167",
+          "compound": "(E)-5-Decen-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 30; Anarsia lineatella entry"
+        },
+        {
+          "productSn": "EP00124",
+          "compound": "(E)-5-decen-1-yl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 30; Anarsia lineatella entry"
+        }
+      ]
+    },
+    {
+      "id": 321,
+      "latinName": "Diloba caeruleocephala",
+      "evidence": [
+        {
+          "productSn": "EP00053",
+          "compound": "(Z)-8-Tridecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 163; Diloba caeruleocephala entry"
+        }
+      ]
+    },
+    {
+      "id": 323,
+      "latinName": "Exomala orientalis",
+      "evidence": [
+        {
+          "productSn": "EP00141",
+          "compound": "(Z)-7-Tetradecen-2-one",
+          "sourceTitle": "Sex pheromone of oriental beetle, Exomala orientalis: Identification and field evaluation",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24242663/",
+          "sourceIdentifier": "PMID 24242663; DOI 10.1007/BF02059892"
+        },
+        {
+          "productSn": "EP00141",
+          "compound": "(Z)-7-Tetradecen-2-one",
+          "sourceTitle": "Identification and synthesis of female sex pheromone of Oriental beetle, Anomala orientalis (Coleoptera: Scarabaeidae)",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24242814/",
+          "sourceIdentifier": "PMID 24242814; DOI 10.1007/BF02033210"
+        }
+      ]
+    },
+    {
+      "id": 324,
+      "latinName": "Chilo auricilius",
+      "evidence": [
+        {
+          "productSn": "EP00053",
+          "compound": "(Z)-8-Tridecenyl acetate",
+          "sourceTitle": "The female sex pheromone of sugarcane stalk borer, Chilo auricilius: identification of four components and field tests",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24307117/",
+          "sourceIdentifier": "PMID 24307117; DOI 10.1007/BF01012357"
+        }
+      ]
+    },
+    {
+      "id": 325,
+      "latinName": "Blitopertha orientalis",
+      "evidence": [
+        {
+          "productSn": "EP00141",
+          "compound": "(Z)-7-Tetradecen-2-one",
+          "sourceTitle": "Identification and synthesis of female sex pheromone of Oriental beetle, Anomala orientalis (Coleoptera: Scarabaeidae)",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24242814/",
+          "sourceIdentifier": "PMID 24242814; DOI 10.1007/BF02033210; Anomala orientalis = Blitopertha orientalis"
+        }
+      ]
+    },
+    {
+      "id": 326,
+      "latinName": "Aonidiella aurantii",
+      "evidence": [
+        {
+          "productSn": "EP00134",
+          "compound": "3-Methyl-6-isopropenyl-9-decen-1-yl acetate",
+          "sourceTitle": "Sex pheromone of the California red scale, Aonidiella aurantii",
+          "sourceUrl": "https://www.nature.com/articles/267698a0",
+          "sourceIdentifier": "PMID 559950; DOI 10.1038/267698a0"
+        }
+      ]
+    },
+    {
+      "id": 327,
+      "latinName": "Bactrocera oleae",
+      "evidence": [
+        {
+          "productSn": "EP00115",
+          "compound": "1,7-Dioxaspiro[5.5]undecane",
+          "sourceTitle": "Isolation and synthesis of 1,7-dioxaspiro[5.5]undecane and 1,7-dioxaspiro[5.5]undecan-3- and -4-ols from the olive fly",
+          "sourceUrl": "https://pubs.rsc.org/en/content/articlelanding/1987/p1/p19870001123",
+          "sourceIdentifier": "DOI 10.1039/P19870001123"
+        }
+      ]
+    },
+    {
+      "id": 328,
+      "latinName": "Nezara viridula",
+      "evidence": [
+        {
+          "productSn": "EP00216",
+          "compound": "(Z)-α-Bisabolene epoxide",
+          "sourceTitle": "Bisabolene epoxides in sex pheromone in Nezara viridula (L.): role of cis isomer and relation to specificity of pheromone",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24241982/",
+          "sourceIdentifier": "PMID 24241982; DOI 10.1007/BF02033716"
+        }
+      ]
+    },
+    {
+      "id": 329,
+      "latinName": "Cosmopolites sordidus",
+      "evidence": [
+        {
+          "productSn": "EP00114",
+          "compound": "1-Ethyl-3,5,7-trimethyl-2,8-dioxabicyclo[3.2.1]octane",
+          "sourceTitle": "Identification and synthesis of sordidin, a male pheromone emitted by Cosmopolites sordidus",
+          "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/004040399402437G",
+          "sourceIdentifier": "DOI 10.1016/0040-4039(94)02437-G"
+        }
+      ]
+    },
+    {
+      "id": 330,
+      "latinName": "Popillia japonica",
+      "evidence": [
+        {
+          "productSn": "EP00144",
+          "compound": "(R,Z)-5-(1-Decenyl)dihydrofuran-2(3H)-one",
+          "sourceTitle": "Synthesis of the sex pheromone of the Japanese beetle",
+          "sourceUrl": "https://link.springer.com/article/10.1007/BF01402924",
+          "sourceIdentifier": "DOI 10.1007/BF01402924"
+        }
+      ]
+    },
+    {
+      "id": 331,
+      "latinName": "Ips paraconfusus",
+      "evidence": [
+        {
+          "productSn": "EP00079",
+          "compound": "Ipsenol",
+          "sourceTitle": "De novo biosynthesis of the aggregation pheromone components ipsenol and ipsdienol by Ips paraconfusus and Ips pini",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11607576/",
+          "sourceIdentifier": "PMID 11607576; DOI 10.1073/pnas.92.18.8393"
+        },
+        {
+          "productSn": "EP00080",
+          "compound": "Ipsdienol",
+          "sourceTitle": "De novo biosynthesis of the aggregation pheromone components ipsenol and ipsdienol by Ips paraconfusus and Ips pini",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11607576/",
+          "sourceIdentifier": "PMID 11607576; DOI 10.1073/pnas.92.18.8393"
+        }
+      ]
+    },
+    {
+      "id": 332,
+      "latinName": "Ips calligraphus",
+      "evidence": [
+        {
+          "productSn": "EP00080",
+          "compound": "Ipsdienol",
+          "sourceTitle": "Pheromonal chirality and integrity of aggregation response in southern species of the bark beetle Ips",
+          "sourceUrl": "https://www.nature.com/articles/272817a0",
+          "sourceIdentifier": "DOI 10.1038/272817a0"
+        }
+      ]
+    },
+    {
+      "id": 333,
+      "latinName": "Dendroctonus ponderosae",
+      "evidence": [
+        {
+          "productSn": "EP00237",
+          "compound": "Frontalin",
+          "sourceTitle": "Frontalin pheromone biosynthesis in the mountain pine beetle, Dendroctonus ponderosae",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3839684/",
+          "sourceIdentifier": "DOI 10.1073/pnas.1316498110"
+        },
+        {
+          "productSn": "EP00238",
+          "compound": "exo-Brevicomin",
+          "sourceTitle": "exo-Brevicomin biosynthesis in the fat body of the mountain pine beetle, Dendroctonus ponderosae",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24532213/",
+          "sourceIdentifier": "PMID 24532213; DOI 10.1007/s10886-014-0381-9"
+        }
+      ]
+    },
+    {
+      "id": 337,
+      "latinName": "Phyllotreta striolata",
+      "evidence": [
+        {
+          "productSn": "EP00095",
+          "compound": "(-)-Verbenone",
+          "sourceTitle": "Antenna-Biased Odorant Receptor PstrOR17 Mediates Attraction of Phyllotreta striolata to (S)-Cis-Verbenol and (-)-Verbenone",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11049977/",
+          "sourceIdentifier": "PMID 38673947; PMCID PMC11049977; DOI 10.3390/ijms25084362"
+        }
+      ]
+    },
+    {
+      "id": 339,
+      "latinName": "Diabrotica virgifera virgifera",
+      "evidence": [
+        {
+          "productSn": "EP00033",
+          "compound": "Estragole (1-Methoxy-4-(2-propenyl)-benzene)",
+          "sourceTitle": "Semiochemical attractants of Diabrotica undecimpunctata howardi Barber, southern corn rootworm, and Diabrotica virgifera virgifera LeConte, the western corn rootworm (Coleoptera: Chrysomelidae)",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24302061/",
+          "sourceIdentifier": "PMID 24302061; DOI 10.1007/BF01020175"
+        },
+        {
+          "productSn": "EP00052",
+          "compound": "trans-Anethole",
+          "sourceTitle": "Semiochemical attractants of Diabrotica undecimpunctata howardi Barber, southern corn rootworm, and Diabrotica virgifera virgifera LeConte, the western corn rootworm (Coleoptera: Chrysomelidae)",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24302061/",
+          "sourceIdentifier": "PMID 24302061; DOI 10.1007/BF01020175; field attractant for western corn rootworm, not a sex-pheromone relationship"
+        }
+      ]
+    },
+    {
+      "id": 340,
+      "latinName": "Elaeidobius kamerunicus",
+      "evidence": [
+        {
+          "productSn": "EP00033",
+          "compound": "Estragole (1-Methoxy-4-(2-propenyl)-benzene)",
+          "sourceTitle": "Kecenderungan kumbang pendebunga, Elaeidobius kamerunicus kelapa sawit terhadap kepekatan sebatian estragol yang berbeza",
+          "sourceUrl": "https://ejournal.ukm.my/serangga/article/view/75511",
+          "sourceIdentifier": "Serangga 29(3), 2024"
+        }
+      ]
+    },
+    {
+      "id": 341,
+      "latinName": "Dendroctonus rufipennis",
+      "evidence": [
+        {
+          "productSn": "EP00237",
+          "compound": "Frontalin",
+          "sourceTitle": "Semiochemical interruption of Dendroctonus rufipennis in Alaska and Colorado",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12698218/",
+          "sourceIdentifier": "PMCID PMC12698218"
+        }
+      ]
+    },
+    {
+      "id": 342,
+      "latinName": "Dendroctonus simplex",
+      "evidence": [
+        {
+          "productSn": "EP00033",
+          "compound": "1-Methoxy-4-(2-propenyl)-benzene",
+          "sourceTitle": "Interrupting the Response of Dendroctonus simplex LeConte (Coleoptera: Curculionidae: Scolytinae) to Compounds That Elicit Aggregation of Adults",
+          "sourceUrl": "https://doi.org/10.22543/0090-0222.2219",
+          "sourceIdentifier": "DOI 10.22543/0090-0222.2219"
+        }
+      ]
+    },
+    {
+      "id": 343,
+      "latinName": "Ips grandicollis",
+      "evidence": [
+        {
+          "productSn": "EP00033",
+          "compound": "1-Methoxy-4-(2-propenyl)-benzene",
+          "sourceTitle": "Survey for attraction-inhibiting semiochemicals for Ips grandicollis (Coleoptera: Curculionidae) in its native and invasive ranges",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/40578325/",
+          "sourceIdentifier": "PMID 40578325"
+        }
+      ]
+    },
+    {
+      "id": 344,
+      "latinName": "Ips typographus",
+      "evidence": [
+        {
+          "productSn": "EP00080",
+          "compound": "Ipsdienol",
+          "sourceTitle": "Attractive and inhibitory effects of bark beetle pheromones on Ips typographus",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10781875/",
+          "sourceIdentifier": "PMCID PMC10781875"
+        },
+        {
+          "productSn": "EP00033",
+          "compound": "Estragole (1-Methoxy-4-(2-propenyl)-benzene)",
+          "sourceTitle": "Field effects of oxygenated monoterpenes and estragole combined with pheromone on attraction of Ips typographus and its natural enemies",
+          "sourceUrl": "https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2023.1292581/full",
+          "sourceIdentifier": "DOI 10.3389/ffgc.2023.1292581"
+        }
+      ]
+    },
+    {
+      "id": 346,
+      "latinName": "Tinea pellionella",
+      "evidence": [
+        {
+          "productSn": "EP00146",
+          "compound": "E-2-Octadecenal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 8; Tinea pellionella entry"
+        }
+      ]
+    },
+    {
+      "id": 347,
+      "latinName": "Frankliniella occidentalis",
+      "evidence": [
+        {
+          "productSn": "EP00219",
+          "compound": "Neryl (S)-2-methylbutanoate",
+          "sourceTitle": "Identification of a male-produced aggregation pheromone in the western flower thrips Frankliniella occidentalis",
+          "sourceUrl": "https://doi.org/10.1007/s10886-005-1351-z",
+          "sourceIdentifier": "PMID 16222777; DOI 10.1007/s10886-005-1351-z"
+        },
+        {
+          "productSn": "EP00220",
+          "compound": "(R)-Lavandulyl acetate",
+          "sourceTitle": "Identification of a male-produced aggregation pheromone in the western flower thrips Frankliniella occidentalis",
+          "sourceUrl": "https://doi.org/10.1007/s10886-005-1351-z",
+          "sourceIdentifier": "PMID 16222777; DOI 10.1007/s10886-005-1351-z"
+        },
+        {
+          "productSn": "EP00160",
+          "compound": "Dodecyl acetate",
+          "sourceTitle": "Identification and bioactivity of alarm pheromone in the western flower thrips, Frankliniella occidentalis",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24249010/",
+          "sourceIdentifier": "PMID 24249010; DOI 10.1007/BF00985001"
+        }
+      ]
+    },
+    {
+      "id": 348,
+      "latinName": "Sesamia nonagrioides",
+      "evidence": [
+        {
+          "productSn": "EP00160",
+          "compound": "Dodecyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 198; Sesamia nonagrioides entry"
+        }
+      ]
+    },
+    {
+      "id": 349,
+      "latinName": "Cnephasia pumicana",
+      "evidence": [
+        {
+          "productSn": "EP00099",
+          "compound": "(Z)-9-Dodecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 70; Cnephasia pumicana entry"
+        },
+        {
+          "productSn": "EP00119",
+          "compound": "(E)-9-Dodecen-1-yl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 70; Cnephasia pumicana entry"
+        },
+        {
+          "productSn": "EP00160",
+          "compound": "Dodecyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 70; Cnephasia pumicana entry"
+        }
+      ]
+    },
+    {
+      "id": 350,
+      "latinName": "Cydia nigricana",
+      "evidence": [
+        {
+          "productSn": "EP00121",
+          "compound": "(E,E)-8,10-Dodecadienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 90; Cydia nigricana entry"
+        },
+        {
+          "productSn": "EP00101",
+          "compound": "(Z)-8-Dodecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 90; Cydia nigricana entry"
+        },
+        {
+          "productSn": "EP00130",
+          "compound": "(E)-10-Dodecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 90; Cydia nigricana entry"
+        }
+      ]
+    },
+    {
+      "id": 351,
+      "latinName": "Hedya nubiferana",
+      "evidence": [
+        {
+          "productSn": "EP00120",
+          "compound": "(E,E)-8,10-Dodecadien-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 102; Hedya nubiferana entry"
+        },
+        {
+          "productSn": "EP00121",
+          "compound": "(E,E)-8,10-Dodecadienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 102; Hedya nubiferana entry"
+        },
+        {
+          "productSn": "EP00101",
+          "compound": "(Z)-8-Dodecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 102; Hedya nubiferana entry"
+        },
+        {
+          "productSn": "EP00160",
+          "compound": "Dodecyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 102; Hedya nubiferana entry"
+        }
+      ]
+    },
+    {
+      "id": 352,
+      "latinName": "Pandemis heparana",
+      "evidence": [
+        {
+          "productSn": "EP00110",
+          "compound": "(Z)-11-Tetradecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 78; Pandemis heparana entry"
+        },
+        {
+          "productSn": "EP00029",
+          "compound": "(Z)-11-Tetradecen-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 78; Pandemis heparana entry"
+        },
+        {
+          "productSn": "EP00008",
+          "compound": "(Z)-9-Tetradecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 78; Pandemis heparana entry"
+        }
+      ]
+    },
+    {
+      "id": 353,
+      "latinName": "Contarinia pisi",
+      "evidence": [
+        {
+          "productSn": "EP00157",
+          "compound": "2-Acetoxytridecane",
+          "sourceTitle": "Identification of sex pheromone components of the pea midge, Contarinia pisi",
+          "sourceUrl": "https://publications.slu.se/?file=publ%2Fshow&id=110576",
+          "sourceIdentifier": "DOI 10.1007/s001140050618"
+        }
+      ]
+    },
+    {
+      "id": 354,
+      "latinName": "Drosophila melanogaster",
+      "evidence": [
+        {
+          "productSn": "EP00165",
+          "compound": "(Z)-11-Octadecenyl acetate",
+          "sourceTitle": "A pheromone receptor mediates 11-cis-vaccenyl acetate-induced responses in Drosophila",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6674374/",
+          "sourceIdentifier": "PMID 16928861; PMCID PMC6674374; DOI 10.1523/JNEUROSCI.0876-06.2006"
+        }
+      ]
+    },
+    {
+      "id": 355,
+      "latinName": "Argyresthia pruniella",
+      "evidence": [
+        {
+          "productSn": "EP00101",
+          "compound": "(Z)-8-Dodecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 15; Argyresthia pruniella entry"
+        },
+        {
+          "productSn": "EP00120",
+          "compound": "(E,E)-8,10-Dodecadien-1-ol",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 15; Argyresthia pruniella entry"
+        },
+        {
+          "productSn": "EP00027",
+          "compound": "(Z)-11-Hexadecenal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 15; Argyresthia pruniella entry"
+        }
+      ]
+    },
+    {
+      "id": 356,
+      "latinName": "Scrobipalpa ocellatella",
+      "evidence": [
+        {
+          "productSn": "EP00161",
+          "compound": "(E)-3-Dodecenyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 36; Scrobipalpa ocellatella entry"
+        }
+      ]
+    },
+    {
+      "id": 357,
+      "latinName": "Duponchelia fovealis",
+      "evidence": [
+        {
+          "productSn": "EP00177",
+          "compound": "(E)-13-Octadecenal",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 133; Duponchelia fovealis entry"
+        }
+      ]
+    },
+    {
+      "id": 358,
+      "latinName": "Synanthedon myopaeformis",
+      "evidence": [
+        {
+          "productSn": "EP00176",
+          "compound": "(E,E)-3,13-Octadecadienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 50; Synanthedon myopaeformis entry"
+        },
+        {
+          "productSn": "EP00175",
+          "compound": "(Z,E)-3,13-Octadecadienyl acetate",
+          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
+          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
+          "sourceIdentifier": "2026-07-26 edition, p. 50; Synanthedon myopaeformis entry"
+        }
+      ]
+    },
+    {
+      "id": 368,
+      "latinName": "Eulia pulchellana",
+      "evidence": [
+        {
+          "productSn": "EP00110",
+          "compound": "(Z)-11-Tetradecenyl acetate",
+          "sourceTitle": "Les acetoxy-1 tetradecene-11 Z et 11 E, constituants de la pheromone sexuelle de Argyrotaenia pulchellana",
+          "sourceUrl": "https://doi.org/10.1051/agro:19840610",
+          "sourceIdentifier": "DOI 10.1051/agro:19840610; Eulia pulchellana = Argyrotaenia pulchellana"
+        },
+        {
+          "productSn": "EP00047",
+          "compound": "(E)-11-Tetradecenyl acetate",
+          "sourceTitle": "Les acetoxy-1 tetradecene-11 Z et 11 E, constituants de la pheromone sexuelle de Argyrotaenia pulchellana",
+          "sourceUrl": "https://doi.org/10.1051/agro:19840610",
+          "sourceIdentifier": "DOI 10.1051/agro:19840610; Eulia pulchellana = Argyrotaenia pulchellana"
+        }
+      ]
+    },
+    {
+      "id": 370,
+      "latinName": "Peribatodes rhomboidaria",
+      "evidence": [
+        {
+          "productSn": "EP00164",
+          "compound": "(Z,Z)-6,9-Nonadecadien-3-one",
+          "sourceTitle": "(Z,Z)-6,9-Nonadecadien-3-one and (Z,Z,Z)-3,6,9-nonadecatriene: identification and synthesis of sex pheromone components of Peribatodes rhomboidaria",
+          "sourceUrl": "https://doi.org/10.1016/S0040-4039(00)61895-6",
+          "sourceIdentifier": "DOI 10.1016/S0040-4039(00)61895-6"
+        }
+      ]
+    },
+    {
+      "id": 372,
+      "latinName": "Amyelois transitella",
+      "evidence": [
+        {
+          "productSn": "EP00109",
+          "compound": "(Z,Z)-11,13-Hexadecadienal",
+          "sourceTitle": "Unusual pheromone chemistry in the navel orangeworm: novel sex attractants and a behavioral antagonist",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15668783/",
+          "sourceIdentifier": "PMID 15668783; DOI 10.1007/s00114-004-0598-5"
+        }
+      ]
+    },
+    {
+      "id": 373,
+      "latinName": "Anoplophora glabripennis",
+      "evidence": [
+        {
+          "productSn": "EP00191",
+          "compound": "4-(Heptyloxy)butan-1-ol",
+          "sourceTitle": "Effects of pheromone and plant volatile release rates and ratios on trapping Anoplophora glabripennis in China",
+          "sourceUrl": "https://research.fs.usda.gov/download/treesearch/46773.pdf",
+          "sourceIdentifier": "DOI 10.1603/EN14129"
+        },
+        {
+          "productSn": "EP00091",
+          "compound": "4-(heptyloxy)butanal",
+          "sourceTitle": "Effects of pheromone and plant volatile release rates and ratios on trapping Anoplophora glabripennis in China",
+          "sourceUrl": "https://research.fs.usda.gov/download/treesearch/46773.pdf",
+          "sourceIdentifier": "DOI 10.1603/EN14129"
+        }
+      ]
+    }
+  ]
+}
