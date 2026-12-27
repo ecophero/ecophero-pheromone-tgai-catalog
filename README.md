@@ -19,6 +19,7 @@ Open technical reference dataset published by **Ecophero** ([Chongqing Botao Bio
 | `ECOPHERO_2026_Pheromone_TGAI_Master_Catalog.pdf` | Printable 23-page master catalog PDF |
 | `ECOPHERO_TGAI_Supplier_Qualification_Pack.pdf` | 2-page B2B supplier qualification & analytical QC overview |
 | `ECOPHERO_Pear_Ester_CAS_3025-30-7_Product_Brief.pdf` | 2-page Flagship Product Brief for **Pear Ester / Ethyl (2E,4Z)-2,4-decadienoate (`EP00128`, CAS `3025-30-7`)** — metric-ton ready stock, dual-column GC-FID (`≥ 95.0%` PEG / `≥ 93.0%` `2E,4Z` cyanopropyl), lot `EP260621` (`96.5%` / `95.4%`), 24-month retest & Codlemone pairing |
+| `ECOPHERO_Trimedlure_CAS_12002-53-8_Product_Brief.pdf` | 2-page Flagship Product Brief for **Trimedlure (`EP00182`, CAS `12002-53-8`)** & **Ceralure B1 (`EP00226`)** — `≥ 95.0%` GC-FID (PEG, identified 4-/5-chloro isomers, lot `EP260217`: `96.5%`), flash point `127.3 °C`, 24-month retest, `1 kg / 25 kg` & bulk Medfly quarantine supply |
 | `ECOPHERO_130_Species_Semiochemical_Citations.json` | Structured JSON mapping **130 insect pest species** to **233 literature citations** (DOI / PubMed / PMC / Pherobase references) |
 | `CITATION.cff` | Standard academic citation metadata |
 
@@ -46,7 +47,7 @@ Open technical reference dataset published by **Ecophero** ([Chongqing Botao Bio
 | `EP00039` | `163041-94-9` | `(E,Z,Z)-3,8,11-Tetradecatrienyl acetate` | Sex pheromone | ≥ 90.0% | *Tuta absoluta* (Tomato leafminer) | [View EP00039](https://ecophero.com/product/detail/196) |
 | `EP00027` | `53939-28-9` | `(Z)-11-Hexadecenal` (`Z11-16:Ald`) | Sex pheromone | ≥ 95.0% | *Helicoverpa armigera* / *H. zea* | [View EP00027](https://ecophero.com/product/detail/184) |
 | `EP00008` | `16725-53-4` | `(Z)-9-Tetradecenyl acetate` (`Z9-14:Ac`) | Sex pheromone | ≥ 95.0% | *Spodoptera frugiperda* (Fall armyworm) | [View EP00008](https://ecophero.com/product/detail/165) |
-| `EP00182` | `12002-53-8` | **Trimedlure** (4-/5-chloro isomers) | Male attractant | ≥ 95.0% | *Ceratitis capitata* (Medfly) | [View EP00182](https://ecophero.com/product/detail/339) |
+| `EP00182` | **`12002-53-8`** | **Trimedlure** (`4-/5-chloro isomer mixture`, `TML`) — *Flagship Medfly Attractant* | Male attractant (para-pheromone) | ≥ 95.0% (GC-FID PEG; lot `EP260217`: `96.5%`) | *Ceratitis capitata* (Medfly) | [View EP00182](https://ecophero.com/product/detail/339) · [PDF Brief](./ECOPHERO_Trimedlure_CAS_12002-53-8_Product_Brief.pdf) |
 | `EP00226` | *(N/A)* | **Ceralure B1** (`ethyl cis-5-iodo-trans-2-methylcyclohexane-1-carboxylate`) | Male attractant | ≥ 90.0% | *Ceratitis capitata* (Medfly) | [View EP00226](https://ecophero.com/product/detail/401) |
 | `EP00149` | `152045-16-4` | `4-Methylnonan-5-ol` (**Ferrugineol**) | Aggregation pheromone | ≥ 95.0% | *Rhynchophorus ferrugineus* (Red palm weevil) | [View EP00149](https://ecophero.com/product/detail/306) |
 | `EP00109` | `71317-73-2` | `(Z,Z)-11,13-Hexadecadienal` | Sex pheromone | ≥ 90.0% | *Amyelois transitella* (Navel orangeworm) | [View EP00109](https://ecophero.com/product/detail/266) |
