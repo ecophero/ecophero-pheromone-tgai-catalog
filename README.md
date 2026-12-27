@@ -22,6 +22,7 @@ Open technical reference dataset published by **Ecophero** ([Chongqing Botao Bio
 | `ECOPHERO_Trimedlure_CAS_12002-53-8_Product_Brief.pdf` | 2-page Flagship Product Brief for **Trimedlure (`EP00182`, CAS `12002-53-8`)** & **Ceralure B1 (`EP00226`)** — `≥ 95.0%` GC-FID (PEG, identified 4-/5-chloro isomers, lot `EP260217`: `96.5%`), flash point `127.3 °C`, 24-month retest, `1 kg / 25 kg` & bulk Medfly quarantine supply |
 | `ECOPHERO_High_Barrier_Specialty_TGAIs_Olean_Japonilure_BMSB_Disparlure_Brief.pdf` | 2-page Flagship Specialty Brief for **Olean (`EP00115`, CAS `180-84-7`)**, **Japonilure (`EP00144`, CAS `64726-91-6`)**, **BMSB Murgantiol (`EP00181`, CAS `1030630-94-4`)**, **`(Z)-α-Bisabolene epoxide` (`EP00216`, CAS `111536-37-9`)**, and **`(+)-Disparlure` (`EP00094`, CAS `54910-51-9`)** |
 | `ECOPHERO_Row_Crop_Vineyard_Bulk_TGAIs_FAW_PinkBollworm_Lobesia_Brief.pdf` | 2-page Flagship Bulk Brief for **Fall Armyworm (`EP00008`/`EP00014`/`EP00113`)**, **Pink Bollworm (`EP00009`/`EP00010`)**, **Boll Weevil Grandlure (`EP00092`/`EP00081`/`EP00093`)**, and **European Grapevine Moth *Lobesia botrana* (`EP00054`/`EP00127`/`EP00099`)** |
+| `ECOPHERO_Aroma_Chemicals_Repellents_Fine_Chem_Applications_Brief.pdf` | 2-page **Beyond Pheromones Applications Brief** covering dual-use **aroma chemicals & fragrance intermediates** (`Pear Ester 3025-30-7`, `M24DD 4493-42-9`, `(Z)-3-Nonen-1-ol 10340-23-5`, `Sulcatol 1569-60-4`, `Raspberry Ketone / Cue-lure / Anisylacetone / Zingerone`), **botanical repellents & pet care** (`Nepetalactone 21651-62-7`, `Nepetalactol 109215-55-6`), and **fine-chemical intermediates** (`(E)-β-Farnesene`, `MBO`, `4-Vinylanisole`) |
 | `ECOPHERO_130_Species_Semiochemical_Citations.json` | Structured JSON mapping **130 insect pest species** to **233 literature citations** (DOI / PubMed / PMC / Pherobase references) |
 | `CITATION.cff` | Standard academic citation metadata |
 
@@ -62,6 +63,18 @@ Open technical reference dataset published by **Ecophero** ([Chongqing Botao Bio
 | `EP00117` | `93-15-2` | **Methyl Eugenol** | Male attractant | ≥ 95.0% | *Bactrocera dorsalis* | [View EP00117](https://ecophero.com/product/detail/274) |
 | `EP00221` | `3572-06-3` | **Cue-lure** | Male attractant | ≥ 95.0% | *Zeugodacus cucurbitae* | [View EP00221](https://ecophero.com/product/detail/396) |
 | `EP00095` | `1196-01-6` | `(-)-Verbenone` | Anti-aggregation | ≥ 93.0% | Bark beetles | [View EP00095](https://ecophero.com/product/detail/252) |
+
+---
+
+## Beyond Pheromones: Dual-Use Aroma Chemicals, Botanical Repellents & Fine-Chemical Intermediates
+
+In addition to insect monitoring and mating disruption, Ecophero's *(Z/E)* stereoselective synthesis and vacuum distillation platform supplies selected catalog molecules for non-agricultural industries ([Download 2-Page Applications Brief PDF](./ECOPHERO_Aroma_Chemicals_Repellents_Fine_Chem_Applications_Brief.pdf)):
+
+- **Stereospecific Aroma Chemicals & Fragrance Intermediates**: **Pear Ester** (`EP00128`, CAS `3025-30-7`, FEMA ref. `3148`, **metric-ton ready stock**), **M24DD** (`EP00215`, `4493-42-9`, FEMA `3859`), **`(Z)`-3-Nonen-1-ol** (`EP00108`, `10340-23-5`, FEMA `4412`), **`(Z)`-3-Hexenyl `(E)`-2-hexenoate** (`EP00059`, `53398-87-1`, FEMA `3928`), **Sulcatol** (`EP00243`, `1569-60-4`, FEMA `4884`), **Raspberry Ketone** (`EP00222`, `5471-51-2`, FEMA `2588`), **Cue-lure / Raspberry Ketone Acetate** (`EP00221`, `3572-06-3`, FEMA `3652`), **Anisylacetone** (`EP00225`, `104-20-1`, FEMA `2672`), **Zingerone** (`EP00224`, `122-48-5`, FEMA `3124`), **`trans`-Anethole** (`EP00052`, `4180-23-8`, FEMA `2086`), **Geranylacetone** (`EP00189`, `3796-70-1`, FEMA `3542`), and **Geranyl Esters** (`EP00203`/`EP00204`/`EP00206`).
+- **DEET-Free Botanical Repellents & Pet Behavioral Actives**: Standardized **Nepetalactone** ([`EP00252`](https://ecophero.com/product/detail/394), CAS `21651-62-7`, `≥ 95.0%`) and **Nepetalactol** ([`EP00253`](https://ecophero.com/product/detail/395), CAS `109215-55-6`, `≥ 95.0%`) for mosquito/tick repellent R&D and feline enrichment products.
+- **Sesquiterpene, Vitamin & Polymer Intermediates**: **`(E)`-β-Farnesene** ([`EP00251`](https://ecophero.com/product/detail/393), `18794-84-8`), **`2-Methyl-3-buten-2-ol` / MBO** ([`EP00246`](https://ecophero.com/product/detail/349), `115-18-4`), and **`4-Vinylanisole`** ([`EP00030`](https://ecophero.com/product/detail/187), `637-69-4`).
+
+*Note: Standard catalog lots are supplied as high-purity technical/fine-chemical grade with GC-FID COA/TDS. Fragrance sensory/IFRA documentation or food-grade qualification is confirmed per customer specification and destination regulation.*
 
 ---
 
