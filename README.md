@@ -40,6 +40,7 @@ Open technical reference dataset published by **Ecophero** ([Chongqing Botao Bio
 
 | Product No. | CAS No. | Compound / Common Name | Role | Min Purity (GC-FID) | Primary Target Pest | Live Spec & COA/TDS |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `EP00128` | **`3025-30-7`** | `Ethyl (2E,4Z)-2,4-decadienoate` (**Pear Ester**) — *Metric-Ton Ready Stock* | Kairomone (*C. pomonella*) & bulk ester | ≥ 95.0% | *Cydia pomonella* (Codling moth) | [View EP00128](https://ecophero.com/product/detail/285) |
 | `EP00120` | `33956-49-9` | `(E,E)-8,10-Dodecadien-1-ol` (**Codlemone**) | Sex pheromone | ≥ 90.0% | *Cydia pomonella* (Codling moth) | [View EP00120](https://ecophero.com/product/detail/277) |
 | `EP00039` | `163041-94-9` | `(E,Z,Z)-3,8,11-Tetradecatrienyl acetate` | Sex pheromone | ≥ 90.0% | *Tuta absoluta* (Tomato leafminer) | [View EP00039](https://ecophero.com/product/detail/196) |
 | `EP00027` | `53939-28-9` | `(Z)-11-Hexadecenal` (`Z11-16:Ald`) | Sex pheromone | ≥ 95.0% | *Helicoverpa armigera* / *H. zea* | [View EP00027](https://ecophero.com/product/detail/184) |
