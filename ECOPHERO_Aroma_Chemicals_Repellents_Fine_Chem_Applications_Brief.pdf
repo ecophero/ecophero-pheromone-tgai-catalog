@@ -1,93 +1,988 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document http://www.reportlab.com
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 2
+/Kids [ 3 0 R 8 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
-/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 4680
 >>
+stream
+Gb!;glZ:gj&c\H;!adR&;NW<AGAl1Q^R\\?qeY0G1ug5C#t_dkKYiKbFo'.&(OR^`K8M[[BekMJ!l?Q*^Kp1YQBW6UQ`C(<KTP5@Ed1=cA`S;4W23_ZrZaG8J+N=BX[ehomWc0K&_Ebgk?@@2kg^-g@BN=H7W$1eLe]PZ?mM5T8`<a26#:<%^1#baK173/o_f^rbm6ZTU4sl7?BBgMMcFjI2XB8IQ?W*q!`Lf4Wu3>2E,]u@I<0[WHVOK,:+i`R/q3b<F[;%kmuOWnnV?H-Z]iS5l]9X6ruriBqLj7/5Lmln_>3bB=/T]/KGi9eGk[6Rs%2Y9,<*BSh\D.gXZ0Km`7/X7KmLf@1'Af.'i-^EjPX,kAK$`$\]A;*;j%*>*5OR/:?EaW!ZpOc/NM/P/E:FeaG7,6=X(_=(F%bVO1U,e<jP.DFsul1DKO2[WTb&O2dHW7U3dq;D,]tK#P<\n(F"[4;#hg9I!GASNh#5#4J.^n9Sc[F,\!1)UH"?V)8jp5O_%2VM^WO1aFBE]E[.l(R0`"9/u(CbdMY'*Aah"$*>*j-TEOmP-ARLQL1O2o=P^1<XjXKoka>0J]s[g!cZGq5k3<.2\l4GRB:Vj5g3&;*p#4@S>gEI".s[Z8SGjf^GpO@@MkGlt"Nd!E0c,*<!XSQFMIR-3]f=Eb5F`@Xnp"<qIZc'"7j0N0R82[[#jn99',!c[J\T#2Z@L9#b`W4NgddH,6(gZ6Ac.f]BeDI**9;V_):Vb3pD6=AEr6O-7ZtDh/E-qY?lmSTg7lfc@S,'&&W?<C&%I3qd)$6;RPo[XSAtI584P=Pf+Z\c:6'Vh7>0`A8N:.=[K(9^12bX`K=BCOC!1TAGX?Y:aZLrVbQ-raSUEpp+RqZa2!+4TQH=/5C,DS_*dJ6R=i=lH/p[;3r"3*$X@PcLVEBZD=Pnco$PJ=62C'NP/@7[>YU+uoM\`r]+VR^`bEa6GqH1aE8.H9jO(okeUNUdiE];sWd5810I%s`M9nncM:n:kN4rs5GMh(Wl2"*OWEVnUqW8*/=_1SJg'cVF9c*ZS`$#7^AFWJZ%7(6DX!CSjUhh+5&SYeBTB<%@uS*JSkW_p461<Qtt=cLmY[6!,fE7OH7CGsoh13;X>^AB-24*1J[C::O6%mGhH4Ocf/gJ/ua2Wp3\#O%EIL]oc$m]OVS3B=\*\8/7LRuTk<f+;Z#6*>GV2H""=Tc:`)&F+'p>/=#r)[N",I6)+#l;gUOpRA-b?o_Kl<PgiV"cqc(gjt&nL-;kbO06i42gmi%O%OU]?\`%gDDF53@KG2,,u^p/XN>DVQ;^nZ_fXIk"Y%#9kaFU"_qC#X;!'3I9#daECs=dnG6!)Ze#\&d\b;Rne7k9um+6VB;El\ob8:X:4.B?E+5U^J@VMMAGSl9:_V*9;i8NT`n>u0o^uXLC6p?1LN<8Jg:BnYQcMlZ8i!0\+VIf5&MN*NJWT=T)k-1t'BA_W$r8[7a[rp^Y;Fge([sRo*`946VGGD\&`O5S#R&A\P+lLGeMHCPr=hmLX.g!Ed!kcV86J78G*]PF*VT$kl$4^=Q>HMrHN_Ve$a[/Vpp*dg)H04oB+,9p+I0O=:H@K\(maoUTfV(0WZ$)g*X>fXUPItK&VIhR-+.tP5,6JM/YdXgW!<#p:fq:0oR!!_d"U^eQ:h'o.nEeCtkVQ]^>-/uJ0(Ehd%gBd%[%Cl+^6k!Hb:$Ho(e"qK0\RlGqI[m<RT@.&+VuDhKi$(g$KN!tlnT`LCCBtNn4ZNs**c).'nH93_!0o9q#(2O]@OJ'Vag,gTS@.u)Da6t2o\!rKZs\P)F/.SE'/_7W?r5CT2!SF^)Vae;0];rb'&D_'N4g;fbqbFT-JM&^]BW"OemYIeOVA25V/dA)2`($g>m)Yhk1D#j:Pi.7/,#\Ik;hf%([htXY_[SGYR_5qXn1gg@WERZ;K@%7G]pshpX\hUUuY)H)%kS%@/Zd2j#SbI>4>R2TL!u?>mjT8=Z&2)rRZR6u64(&)6_B`jn"FZ/AQbYdH>h2Yo"N&i3C(Q!ik2k8'\t"cm4!2S$9F<>%ZE1l%?q%g&/Q]3P#+4V#[%R:B@/jqsPp)oIVoZC,oJ*:Q9t@7RAg&'Y:]0+&7+"7nXn.Z_N+ja!=3hP,6?@XFkp*09qk:5^%015_D5p*Ko=(BG3R!]_#-1=lGHSk*#.>7;l7N2E!66-#a=d:XbTiY)qXK=O5X6W&*mQ)n-M5N1LlDfjSe^k`QXF5W)eT@A&nO5+'Sd7p)mpX2/qQOBc6`8j[9)uVC!jfu'GZo;[YA6#q6hlRs,h99-gKP&]p]DWda2'"1"e*Bp!VGh&KHC_'AFh.cL"]PubD&[nH.3Q`%7DKLPUH\ge>^$dn3219^8!qNI9j/!>^3BMp;qdPd9@LR8[E.ti,sNPs&DI4<cRX)4QCO;@b,n"j;O4k\b;ej"lL.+VD96b(=[hU8>paY`<g!3YM)X_,M78cJ**@o;3P=aI5A'B0.:Oc9s+q2r3tpn^brY:6Jm)rV\N97QVK?bqe8kkj6,1U.%\=YP>;PqYWDhre2LkAKWTWKJ@Cb_^7#%R6D;DUJmkp=`G=m&>9PmmoB>-uQHf[qJFC(@k4cp%QP99ou*oW)XTJ!d`HXjS@EDo,]oqDet:RY"cc1,7u+3,88/\1!=i_eNhISmSK"4/k3?"SFf,)@"4UX7`HobtK^4.WQgQL^aQ$^<j`;37jop&ZFMOZc"S>IEd)G1&eiZHNr(j,$jerQM.]B@_p15j!p=d.f=2l&IHLR:GD4)=?P`D3nskUR;47CQ=Xk4=Pt"UN@T(0`GVe`Wo!7#&.O^<7(^#)C9IhfNXM%/[.a=[5Y=F6=;1F'qD=L\-[.*nQ1R;4I4;;dkUrdF,nl8!j>h>[#Zd.g)dH=8X,BE&i5l%!>plo1;kYbfi*t!pbkT:>VamRbu;O.R'@sje%qN6OiTUVUO3sN@&QpDKd_#t+kRfhf&#%"]"P]h4+\j'c5*naj`/QZ[&#l$<BB;[B6_%qA+ZlqqHukl!j:9%hu;0=2`=X;*`O$+/8n19]nIs/]Ff>X1FTcSnCIEoi-1b^ESLV>LtNf($'VYH\XWl8j3ZNW_J&.Vmt0sL4A./*6H^0iBf&b_T9*]B:'(+lZ$[2<PM-.Gg#B.W$R>#l;1P@d31#:H3\AjPC?&]<#HkbsomT>%^$#;se5LQYRiTBV\P4s&X#@86-0NuZ.Z1cq#?]Z!W%nq+!2toECN$-]h;D]_!WXqkLCdPgciAI_!R?8%[`X/L3%-K:\DZ9cFKTO+b@6JJp(-UG;4115aoj0n+HF1%U<F1aF-2$q-4/#5J/2sVm=tIj+2?:sH8e-elT:Osa>[d*2dWnk(BSQfLN>-Z<R\A\3!\Kjg)IIf2g?-TD_T'<k<$2TREPg7N^&@]:VLiq?i.A;a5W?_[EjbU:&,'Nf/AVFf\_QfIpL=mMq%c7kJ/b^_0^c`:>_[d2!/Q`3Q-4J'4NoOeS?2`6Qc9_c%`79oN7q<26=o0=`AMS$,"O%\)r%\S>dh"hP_GR5Qf$cOkGs">OZ(qKE]U$ac+W75j^6^hu9TdiI>.DEXTIPc#CFl1/VpB&*AZ?]d>-m<O8N$V09%H<ZeXrS;CL]cV=6[s/pYODuHGI\"9\'?MJMI`:(`n'TBUhLF>Dh0_<HAII6!ap,edZ+rt4F8"scR3kuaRM-*tepmV&DrLFOBQ7!r7;QRbHGd<\=-3F8a\TT2S[.Xg0',W5(rO]Y@+;TKR3$21Y<0YoT(Aon:fZii'(Kq\rMZ4W=^X`bO5hFI5p+f:9b1a>J_FMi,EqA2J];_]QS^G$:MqVh&E@Btm&C((e#WD&fLPLKqc$ssC4nf#JF0%eual?lG%1+B%iK`@p4(-WFcfeSYf@c\MC_c(3]'/6raTGA&\Y^jb8=^X7dJs8r<+KRC'SY%@(^21DVUI;]<iW`OX>tOfhj,0^`EfTPO=#7Y]kD1l?bOkua64IdVGUF$Phn+=)3hQfa#Ue.70#L]YL:i6Z42N_;]0%G/&dbsCeuIt*$[L%*>c!L$oo%lTf>eYbl2lQ1uoBF.qjPQ#B3`l5YdoG:rH!.5'r)GlBmoPfR#ET.jUaK.0latBKVW7a"iks^>Dq$1>Ypg[7;Z><L_@9(TAGa.Y[*t?!drF3Z6L-oK/c"G1eBW0\C3RfLd.m2VTj:Y&lt9XfHGCMf.<Vac3^F"uZ]cj/CCX?CtsCWlSVo$Bn6@i;mn_rhIEc7UKW/*hB#(WEPdgYqj1Nhk@c_&P]#b@U1idf>"R/LH9$GhQjkfRD&/-k$+'r6oWX<pf+HG^<ficY2lQ]W-U&J:n%5ePlmh^A2bkApI-F$5Z'k(KL#bK/259%=#Mr"8ILKCnKKb]_\,GTU!R)QP>"Y=-I@UtaW6%U+jVi+Y,VM3=]AAcpI.H>]_BQ^X,M`<jsa1j6pF@\h`@=%$NZ]$ba[3i:Tfa*jSneSHGfFDoM4kg_jlWAQZ,QR-Q\WIMm+;KDiYC_CXu;dE0-nbh20\W;MOkVW1"p^1A/'90tnc5/MtUM.P&A[<Ui="!=2'0Th(Ug.B@I0<[dM_8fIfUb3IeeS_T)pauG%EVEjtc#_Aa)LJpP'1OVUTpGpMkYYAMQ:6+bXiRXs0YqEk9#1N(0KEr%!W<H_EX5P5/,3sDB0iEX[6rQ_^=[bUo(F;*H?l\e,?UlD\rX38s%DV~>
+endstream
 endobj
 5 0 obj
 <<
-/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/F1 6 0 R
+/F2 7 0 R
 >>
 endobj
 6 0 obj
 <<
-/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/Author (Ecophero \(Chongqing Botao Biotechnology Co., Ltd.\)) /CreationDate (D:20261227055648-08'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261227055648-08'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
-  /Subject (\(unspecified\)) /Title (ECOPHERO Beyond Pheromones: Aroma Chemicals, Botanical Repellents & Fine-Chemical Intermediates) /Trapped /False
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Count 2 /Kids [ 4 0 R 5 0 R ] /Type /Pages
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 9 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 4680
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 3467
 >>
 stream
-Gb!;glZ:gj&c\H;!adR&;NW<AGAl1Q^R\\?qeY0G1ug5C#t_dkKYiKbFo'.&(OR^`K8M[[BekMJ!l?Q*^Kp1YQBW6UQ`C(<KTP5@Ed1=cA`S;4W23_ZrZaG8J+N=BX[ehomWc0K&_Ebgk?@@2kg^-g@BN=H7W$1eLe]PZ?mM5T8`<a26#:<%^1#baK173/o_f^rbm6ZTU4sl7?BBgMMcFjI2XB8IQ?W*q!`Lf4Wu3>2E,]u@I<0[WHVOK,:+i`R/q3b<F[;%kmuOWnnV?H-Z]iS5l]9X6ruriBqLj7/5Lmln_>3bB=/T]/KGi9eGk[6Rs%2Y9,<*BSh\D.gXZ0Km`7/X7KmLf@1'Af.'i-^EjPX,kAK$`$\]A;*;j%*>*5OR/:?EaW!ZpOc/NM/P/E:FeaG7,6=X(_=(F%bVO1U,e<jP.DFsul1DKO2[WTb&O2dHW7U3dq;D,]tK#P<\n(F"[4;#hg9I!GASNh#5#4J.^n9Sc[F,\!1)UH"?V)8jp5O_%2VM^WO1aFBE]E[.l(R0`"9/u(CbdMY'*Aah"$*>*j-TEOmP-ARLQL1O2o=P^1<XjXKoka>0J]s[g!cZGq5k3<.2\l4GRB:Vj5g3&;*p#4@S>gEI".s[Z8SGjf^GpO@@MkGlt"Nd!E0c,*<!XSQFMIR-3]f=Eb5F`@Xnp"<qIZc'"7j0N0R82[[#jn99',!c[J\T#2Z@L9#b`W4NgddH,6(gZ6Ac.f]BeDI**9;V_):Vb3pD6=AEr6O-7ZtDh/E-qY?lmSTg7lfc@S,'&&W?<C&%I3qd)$6;RPo[XSAtI584P=Pf+Z\c:6'Vh7>0`A8N:.=[K(9^12bX`K=BCOC!1TAGX?Y:aZLrVbQ-raSUEpp+RqZa2!+4TQH=/5C,DS_*dJ6R=i=lH/p[;3r"3*$X@PcLVEBZD=Pnco$PJ=62C'NP/@7[>YU+uoM\`r]+VR^`bEa6GqH1aE8.H9jO(okeUNUdiE];sWd5810I%s`M9nncM:n:kN4rs5GMh(Wl2"*OWEVnUqW8*/=_1SJg'cVF9c*ZS`$#7^AFWJZ%7(6DX!CSjUhh+5&SYeBTB<%@uS*JSkW_p461<Qtt=cLmY[6!,fE7OH7CGsoh13;X>^AB-24*1J[C::O6%mGhH4Ocf/gJ/ua2Wp3\#O%EIL]oc$m]OVS3B=\*\8/7LRuTk<f+;Z#6*>GV2H""=Tc:`)&F+'p>/=#r)[N",I6)+#l;gUOpRA-b?o_Kl<PgiV"cqc(gjt&nL-;kbO06i42gmi%O%OU]?\`%gDDF53@KG2,,u^p/XN>DVQ;^nZ_fXIk"Y%#9kaFU"_qC#X;!'3I9#daECs=dnG6!)Ze#\&d\b;Rne7k9um+6VB;El\ob8:X:4.B?E+5U^J@VMMAGSl9:_V*9;i8NT`n>u0o^uXLC6p?1LN<8Jg:BnYQcMlZ8i!0\+VIf5&MN*NJWT=T)k-1t'BA_W$r8[7a[rp^Y;Fge([sRo*`946VGGD\&`O5S#R&A\P+lLGeMHCPr=hmLX.g!Ed!kcV86J78G*]PF*VT$kl$4^=Q>HMrHN_Ve$a[/Vpp*dg)H04oB+,9p+I0O=:H@K\(maoUTfV(0WZ$)g*X>fXUPItK&VIhR-+.tP5,6JM/YdXgW!<#p:fq:0oR!!_d"U^eQ:h'o.nEeCtkVQ]^>-/uJ0(Ehd%gBd%[%Cl+^6k!Hb:$Ho(e"qK0\RlGqI[m<RT@.&+VuDhKi$(g$KN!tlnT`LCCBtNn4ZNs**c).'nH93_!0o9q#(2O]@OJ'Vag,gTS@.u)Da6t2o\!rKZs\P)F/.SE'/_7W?r5CT2!SF^)Vae;0];rb'&D_'N4g;fbqbFT-JM&^]BW"OemYIeOVA25V/dA)2`($g>m)Yhk1D#j:Pi.7/,#\Ik;hf%([htXY_[SGYR_5qXn1gg@WERZ;K@%7G]pshpX\hUUuY)H)%kS%@/Zd2j#SbI>4>R2TL!u?>mjT8=Z&2)rRZR6u64(&)6_B`jn"FZ/AQbYdH>h2Yo"N&i3C(Q!ik2k8'\t"cm4!2S$9F<>%ZE1l%?q%g&/Q]3P#+4V#[%R:B@/jqsPp)oIVoZC,oJ*:Q9t@7RAg&'Y:]0+&7+"7nXn.Z_N+ja!=3hP,6?@XFkp*09qk:5^%015_D5p*Ko=(BG3R!]_#-1=lGHSk*#.>7;l7N2E!66-#a=d:XbTiY)qXK=O5X6W&*mQ)n-M5N1LlDfjSe^k`QXF5W)eT@A&nO5+'Sd7p)mpX2/qQOBc6`8j[9)uVC!jfu'GZo;[YA6#q6hlRs,h99-gKP&]p]DWda2'"1"e*Bp!VGh&KHC_'AFh.cL"]PubD&[nH.3Q`%7DKLPUH\ge>^$dn3219^8!qNI9j/!>^3BMp;qdPd9@LR8[E.ti,sNPs&DI4<cRX)4QCO;@b,n"j;O4k\b;ej"lL.+VD96b(=[hU8>paY`<g!3YM)X_,M78cJ**@o;3P=aI5A'B0.:Oc9s+q2r3tpn^brY:6Jm)rV\N97QVK?bqe8kkj6,1U.%\=YP>;PqYWDhre2LkAKWTWKJ@Cb_^7#%R6D;DUJmkp=`G=m&>9PmmoB>-uQHf[qJFC(@k4cp%QP99ou*oW)XTJ!d`HXjS@EDo,]oqDet:RY"cc1,7u+3,88/\1!=i_eNhISmSK"4/k3?"SFf,)@"4UX7`HobtK^4.WQgQL^aQ$^<j`;37jop&ZFMOZc"S>IEd)G1&eiZHNr(j,$jerQM.]B@_p15j!p=d.f=2l&IHLR:GD4)=?P`D3nskUR;47CQ=Xk4=Pt"UN@T(0`GVe`Wo!7#&.O^<7(^#)C9IhfNXM%/[.a=[5Y=F6=;1F'qD=L\-[.*nQ1R;4I4;;dkUrdF,nl8!j>h>[#Zd.g)dH=8X,BE&i5l%!>plo1;kYbfi*t!pbkT:>VamRbu;O.R'@sje%qN6OiTUVUO3sN@&QpDKd_#t+kRfhf&#%"]"P]h4+\j'c5*naj`/QZ[&#l$<BB;[B6_%qA+ZlqqHukl!j:9%hu;0=2`=X;*`O$+/8n19]nIs/]Ff>X1FTcSnCIEoi-1b^ESLV>LtNf($'VYH\XWl8j3ZNW_J&.Vmt0sL4A./*6H^0iBf&b_T9*]B:'(+lZ$[2<PM-.Gg#B.W$R>#l;1P@d31#:H3\AjPC?&]<#HkbsomT>%^$#;se5LQYRiTBV\P4s&X#@86-0NuZ.Z1cq#?]Z!W%nq+!2toECN$-]h;D]_!WXqkLCdPgciAI_!R?8%[`X/L3%-K:\DZ9cFKTO+b@6JJp(-UG;4115aoj0n+HF1%U<F1aF-2$q-4/#5J/2sVm=tIj+2?:sH8e-elT:Osa>[d*2dWnk(BSQfLN>-Z<R\A\3!\Kjg)IIf2g?-TD_T'<k<$2TREPg7N^&@]:VLiq?i.A;a5W?_[EjbU:&,'Nf/AVFf\_QfIpL=mMq%c7kJ/b^_0^c`:>_[d2!/Q`3Q-4J'4NoOeS?2`6Qc9_c%`79oN7q<26=o0=`AMS$,"O%\)r%\S>dh"hP_GR5Qf$cOkGs">OZ(qKE]U$ac+W75j^6^hu9TdiI>.DEXTIPc#CFl1/VpB&*AZ?]d>-m<O8N$V09%H<ZeXrS;CL]cV=6[s/pYODuHGI\"9\'?MJMI`:(`n'TBUhLF>Dh0_<HAII6!ap,edZ+rt4F8"scR3kuaRM-*tepmV&DrLFOBQ7!r7;QRbHGd<\=-3F8a\TT2S[.Xg0',W5(rO]Y@+;TKR3$21Y<0YoT(Aon:fZii'(Kq\rMZ4W=^X`bO5hFI5p+f:9b1a>J_FMi,EqA2J];_]QS^G$:MqVh&E@Btm&C((e#WD&fLPLKqc$ssC4nf#JF0%eual?lG%1+B%iK`@p4(-WFcfeSYf@c\MC_c(3]'/6raTGA&\Y^jb8=^X7dJs8r<+KRC'SY%@(^21DVUI;]<iW`OX>tOfhj,0^`EfTPO=#7Y]kD1l?bOkua64IdVGUF$Phn+=)3hQfa#Ue.70#L]YL:i6Z42N_;]0%G/&dbsCeuIt*$[L%*>c!L$oo%lTf>eYbl2lQ1uoBF.qjPQ#B3`l5YdoG:rH!.5'r)GlBmoPfR#ET.jUaK.0latBKVW7a"iks^>Dq$1>Ypg[7;Z><L_@9(TAGa.Y[*t?!drF3Z6L-oK/c"G1eBW0\C3RfLd.m2VTj:Y&lt9XfHGCMf.<Vac3^F"uZ]cj/CCX?CtsCWlSVo$Bn6@i;mn_rhIEc7UKW/*hB#(WEPdgYqj1Nhk@c_&P]#b@U1idf>"R/LH9$GhQjkfRD&/-k$+'r6oWX<pf+HG^<ficY2lQ]W-U&J:n%5ePlmh^A2bkApI-F$5Z'k(KL#bK/259%=#Mr"8ILKCnKKb]_\,GTU!R)QP>"Y=-I@UtaW6%U+jVi+Y,VM3=]AAcpI.H>]_BQ^X,M`<jsa1j6pF@\h`@=%$NZ]$ba[3i:Tfa*jSneSHGfFDoM4kg_jlWAQZ,QR-Q\WIMm+;KDiYC_CXu;dE0-nbh20\W;MOkVW1"p^1A/'90tnc5/MtUM.P&A[<Ui="!=2'0Th(Ug.B@I0<[dM_8fIfUb3IeeS_T)pauG%EVEjtc#_Aa)LJpP'1OVUTpGpMkYYAMQ:6+bXiRXs0YqEk9#1N(0KEr%!W<H_EX5P5/,3sDB0iEX[6rQ_^=[bUo(F;*H?l\e,?UlD\rX38s%DV~>endstream
+Gb!#^D0+IA&cV3*Z!Wr>>*1$(-8M!4WlT5Ieo.g@G;C7hJLSZL64jVtfr(>:nU1DOLit%Jaf.4Y&mHJD@"E`LpXqtP=nj]L1Kk?<\=rmV,A,ELN0nClFE9q3RtImLX<-VZVB:&K9*:NK_8+$*kV]KX[g*tB2Y6j^-^2*7AQ+&-OQ%kL,*."]BR(X:B]ObWIm(%.N#9toC?\1SDjEeHCKKh0-u28ka9=;q`qPO2$ME`]PMajJG]\4R1;:Juhs'.k_AIa74rsTDG4X2Un;Q5Nn`e$F(nHW3:If(/YHH1?jlZ4+@R@PZ=2U)/Z>\X7V45eQo2d6_-[_LVA?u^X3Mr]c$6#=OK\fY450/nbEPrO%(7@]+Od8FsY!bi+NcTb^E@Qpp>V,N?e$Khb6;1lqMW,q-#+H+$(8j>?7R8>[)7U/t#%WJ6^kPV.+Kum4dILR.Wfe_l.V5Wul*QWqc=VJ$f!rU2j-]#/-q#P2F<g>b?i!"--""S>?0*86k(V"e9JBWcV-MA\*p;2%kihs8Rr*P![N3t80]r->`]!QIIuV:(>Ba7F=S:O[+dENXPE*ZC)rimoJi;jbm7&]`4I<$%9]H;&5DV=LLo&h[0Il+<(UV\Lm>&o->LR"QOq<6?ef\oT=D\`;blC0Nl]hf-gLR0>Pf!l80%Jqn0@Mm*Skc8@P6[3h%fd6]Gs%A^[%OBh+C%Z=,'_h:!kXrmHlE#3VNcpb-M%C:,=.IG@#g#'EB0p%T#^a]_;fo''dO,7]Ss+cN"a"8=D!uFb;d25nkh:a5Fh8<2"#G\W&c,j(<Zk^<_FtW?K1Hf_=K=S/Db5,X4GPj:gE1b#/30,KI7,DA3*a.?r66'#!p;UfRE4#)V`_.4F>Ng1XmO$6XPBH^D/SqjrFlbnBT>I9=Y&[X#A>IndMV$;Qidsj`4uJ.^27OP7-[)BK4[k:'!.&a)ddn?9nTq/qKJG_rF?T=Rl<UQ^hE5ZX<lj4O<XXQl_pbX2X?=3btn3i/#:KaEs@d,,."JE$ck>l!A13g)`69+CsfoDVF/ElWu!W^!G_PR8dcSbd%@PY!Au1qm_:+T6[`t/rJ)W*H!rh_)Hs*Y;i0EQ"AX?Xk2$7@5HeNL2S#`f9O+O+KQ;gPLFg>r7@[u*fcV1_V@d'fO2F3g+NZN"s<`*l5tMRcnhf=d)V8gI!W/clS:q#ZAjB(4b>KeniC[^-.4h8k_Lrl&RuuBYKOG?4dmZI@&]*[0CT^!n=XPKh-gK\_kZr_K1CZO(+J0$?XQE?#"=jL(#3RR<sk2=M%M1WE4:ib=Y?VqW%?d=`0^q$Mu6=5L*p'JG4d%sSUJE,=mL`D+\!?@BDA[jG"4j4"1H<1W:arU,&k-*TQX*dm1H^PP%`:;"^f3JM^GTpMi,k]r7;(,<s7^[YQF+W>>cSkhkDs0R7DmV@u^/!W6[aBGok32A=i@&<GJjSpr=_ioIp.>HsdEcb6\cF"!<"(PQM]t<^>7Y%nt$=a!Te!f"i6+KI4:Jl9;\K4LWi$3[6OY"1lkD5ca,L%Hqo,<HS^te'lB='=NmD63cM_$=p0KD7&--+.BXd\E[rNFn\q"m"HI7oS6#BCP)&Qi_d%rM9r9)ke0SeA?o*4mTcV%^Qil/XO;,AMR_:n<G@;\lNB9_4,EV\ZX^Gm)<3,_Z4"2N"rR-hgcg'?B]mM3^`8d&s0&E^%kmGTg_#s8#D:$6rBHo:L8O9@rd)?:b8sI..?`@hjZh)_oIc2P1%mBGg3<1#S`h"$6IuM4G6bPE.`lIWAQ)IaBc-P=C_tI&/_>+BS`$b+fsZXoZP]9N\n`RoOV;U^qUhmlc?GT=,M6I?4A%V>d0u,]FlJt7;S8p%lZ)0,)(/@J7,K:'A?q*=`Bk]%[]gPUR3]$i:Y[#NAagfBZWq'nEk-iR^3pA9=\h!lH2PI#R0!pP?pF^5\QVdpE)j#kC[WKca0/lr@i"du5^*)9OMN)C@(<fr^4-P=[W*qBq'n*=ispj1)R^e(pGr7m=lZmjZZj9f97T%l:$1eojo#Ip?Qef-VLO4e(2`uqR]<""BnJC:b6=fBp6,iY+Hpd%1?h;K$3&RdDiN>FN]7/2a47e@];qO+DU"F'D<@U<-dn]PSoC<0[2`ta!oFk4I^fbf\)a1=m6Y(<k;Zb`dc3ZGVtJe3bVY@AYH+C&jj3mE=@8E8Y/u9$Ye/Y`m0C8,UNU"BGJ$To'rc?HU7#ib>156^1K>1;MWi'p<B88M<uFT4$D3TY/6!s&R0%d--GQZ^-2J/IPpF"LA8tT'7QY&!2uf<!3t&W;(J&`95;@;!r%=Kl:CUnu9AncFD=)-APBf4jpA^75lq+/9nbE_3)$Vor4qF6'g4+c7"H,hG"#0GG6RSHln3)U0NcJE6C;"fBJTc#C\#V,tN7RkMGlbN`=/gX"@98k%-ZN23SPo1S^s+ldG9W:YG.Z+;\obC4l-o$s;eLBH:>PoCKRYQ_#e@6*T;mjbDQNa&JW&=2WqtI>e%[d'G?M/jSDQ,ph9r]&I?0-KRa&5?mXtYnUoE4L$c8Y^I0/_nB6F4FqYcajHX!Z?<(WmsZE14<e->1WY:W4PkVNj4eMgX_Jnr\-<s^N['rniRl<Ki"dZIek-,R0U+;=JNhHtj2p@(<FYps`n0q_UcInai\<EDA-aiIa=,F++gF>#\7;CjScX0S,ff$\k$O7269=Ai"(^iN\Cc"/?YB4gIL3[]HkG-pdOP<Lm@pI)3rb[Y55Fllq1p`YjBjKJ)QI7$QJ-')"K'eQ"N`I+LDP]YW+'`,NS\OM!-R)m_&raOGM7k09cUW[)>j5-[G<kC_2NpJktetH\[VWoY:LeBk_[aU)kMZcQC]P_VOdXZAeP&B4A$Cnnd4\ti>^d\cHUAu.&9`].S(XTZd=7[YQ&@q%\8^o-k%$VMiKs*#,":@`LK1KOM4>)n?4M.4a(1[)S,srim=B=%WO^*Dt-qL@`Q8>$g:*6'p8%HQmj>)L]an5S5IY]q3&b1h?q`X)eRaSo:nJt+`86N5Lk_,kKWL#$nH'p/%_P9)A;R[[>ZHK9g8Yr"n_]dPW+"aOPY?SB9e-&&mkcEjL&+E7MVGVOn$94VeW1ltc0G9Ym$JGZIdEAR^^5/l/QHK=XCX3A(5oHa8<2kVJ\V&LAK,=PDJAZc`D@;=c!fi.301;WpkZCS=k\OOr2:HKFBA/s3WFrqI(A*!\HW.&9hcUj+BN#A`nZ1s.mdB[MHsOV!C&Gc1AOUcN4B\Be+#_oh3L\;0O1kV&H%VLE-g#LZHM4]]p1YtFA?5kmXnZ8Ah)h'lAQHJ0pI-@6\]CTRMs8ilVr*tDg).3Y"TWnPYMf82a<*[Ff-G4Gi,S=JRc4;E/>Z23@.G7fNkYb3@694iSBqNmT;b7`K2bp!P!6f^0-Ghj'of$BUU+uU_J>[\0\+M7#@3-U)M/atf!"gON$FRaHm<4)l-bl\\"ZNJROr5aF>"b9HRHPW)7c.h[0%n=5mRDnFLdAM~>
+endstream
 endobj
 10 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3467
+/Author (Ecophero \050Chongqing Botao Biotechnology Co\056\054 Ltd\056\051)
+/CreationDate (D\07220261227055648\05508\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261227055648\05508\04700\047)
+/Producer (ReportLab PDF Library \055 www\056reportlab\056com)
+/Subject (\050unspecified\051)
+/Title (ECOPHERO Beyond Pheromones\072 Aroma Chemicals\054 Botanical Repellents \046 Fine\055Chemical Intermediates)
+/Trapped /False
+>>
+endobj
+11 0 obj
+<<
+/Length 10658
 >>
 stream
-Gb!#^D0+IA&cV3*Z!Wr>>*1$(-8M!4WlT5Ieo.g@G;C7hJLSZL64jVtfr(>:nU1DOLit%Jaf.4Y&mHJD@"E`LpXqtP=nj]L1Kk?<\=rmV,A,ELN0nClFE9q3RtImLX<-VZVB:&K9*:NK_8+$*kV]KX[g*tB2Y6j^-^2*7AQ+&-OQ%kL,*."]BR(X:B]ObWIm(%.N#9toC?\1SDjEeHCKKh0-u28ka9=;q`qPO2$ME`]PMajJG]\4R1;:Juhs'.k_AIa74rsTDG4X2Un;Q5Nn`e$F(nHW3:If(/YHH1?jlZ4+@R@PZ=2U)/Z>\X7V45eQo2d6_-[_LVA?u^X3Mr]c$6#=OK\fY450/nbEPrO%(7@]+Od8FsY!bi+NcTb^E@Qpp>V,N?e$Khb6;1lqMW,q-#+H+$(8j>?7R8>[)7U/t#%WJ6^kPV.+Kum4dILR.Wfe_l.V5Wul*QWqc=VJ$f!rU2j-]#/-q#P2F<g>b?i!"--""S>?0*86k(V"e9JBWcV-MA\*p;2%kihs8Rr*P![N3t80]r->`]!QIIuV:(>Ba7F=S:O[+dENXPE*ZC)rimoJi;jbm7&]`4I<$%9]H;&5DV=LLo&h[0Il+<(UV\Lm>&o->LR"QOq<6?ef\oT=D\`;blC0Nl]hf-gLR0>Pf!l80%Jqn0@Mm*Skc8@P6[3h%fd6]Gs%A^[%OBh+C%Z=,'_h:!kXrmHlE#3VNcpb-M%C:,=.IG@#g#'EB0p%T#^a]_;fo''dO,7]Ss+cN"a"8=D!uFb;d25nkh:a5Fh8<2"#G\W&c,j(<Zk^<_FtW?K1Hf_=K=S/Db5,X4GPj:gE1b#/30,KI7,DA3*a.?r66'#!p;UfRE4#)V`_.4F>Ng1XmO$6XPBH^D/SqjrFlbnBT>I9=Y&[X#A>IndMV$;Qidsj`4uJ.^27OP7-[)BK4[k:'!.&a)ddn?9nTq/qKJG_rF?T=Rl<UQ^hE5ZX<lj4O<XXQl_pbX2X?=3btn3i/#:KaEs@d,,."JE$ck>l!A13g)`69+CsfoDVF/ElWu!W^!G_PR8dcSbd%@PY!Au1qm_:+T6[`t/rJ)W*H!rh_)Hs*Y;i0EQ"AX?Xk2$7@5HeNL2S#`f9O+O+KQ;gPLFg>r7@[u*fcV1_V@d'fO2F3g+NZN"s<`*l5tMRcnhf=d)V8gI!W/clS:q#ZAjB(4b>KeniC[^-.4h8k_Lrl&RuuBYKOG?4dmZI@&]*[0CT^!n=XPKh-gK\_kZr_K1CZO(+J0$?XQE?#"=jL(#3RR<sk2=M%M1WE4:ib=Y?VqW%?d=`0^q$Mu6=5L*p'JG4d%sSUJE,=mL`D+\!?@BDA[jG"4j4"1H<1W:arU,&k-*TQX*dm1H^PP%`:;"^f3JM^GTpMi,k]r7;(,<s7^[YQF+W>>cSkhkDs0R7DmV@u^/!W6[aBGok32A=i@&<GJjSpr=_ioIp.>HsdEcb6\cF"!<"(PQM]t<^>7Y%nt$=a!Te!f"i6+KI4:Jl9;\K4LWi$3[6OY"1lkD5ca,L%Hqo,<HS^te'lB='=NmD63cM_$=p0KD7&--+.BXd\E[rNFn\q"m"HI7oS6#BCP)&Qi_d%rM9r9)ke0SeA?o*4mTcV%^Qil/XO;,AMR_:n<G@;\lNB9_4,EV\ZX^Gm)<3,_Z4"2N"rR-hgcg'?B]mM3^`8d&s0&E^%kmGTg_#s8#D:$6rBHo:L8O9@rd)?:b8sI..?`@hjZh)_oIc2P1%mBGg3<1#S`h"$6IuM4G6bPE.`lIWAQ)IaBc-P=C_tI&/_>+BS`$b+fsZXoZP]9N\n`RoOV;U^qUhmlc?GT=,M6I?4A%V>d0u,]FlJt7;S8p%lZ)0,)(/@J7,K:'A?q*=`Bk]%[]gPUR3]$i:Y[#NAagfBZWq'nEk-iR^3pA9=\h!lH2PI#R0!pP?pF^5\QVdpE)j#kC[WKca0/lr@i"du5^*)9OMN)C@(<fr^4-P=[W*qBq'n*=ispj1)R^e(pGr7m=lZmjZZj9f97T%l:$1eojo#Ip?Qef-VLO4e(2`uqR]<""BnJC:b6=fBp6,iY+Hpd%1?h;K$3&RdDiN>FN]7/2a47e@];qO+DU"F'D<@U<-dn]PSoC<0[2`ta!oFk4I^fbf\)a1=m6Y(<k;Zb`dc3ZGVtJe3bVY@AYH+C&jj3mE=@8E8Y/u9$Ye/Y`m0C8,UNU"BGJ$To'rc?HU7#ib>156^1K>1;MWi'p<B88M<uFT4$D3TY/6!s&R0%d--GQZ^-2J/IPpF"LA8tT'7QY&!2uf<!3t&W;(J&`95;@;!r%=Kl:CUnu9AncFD=)-APBf4jpA^75lq+/9nbE_3)$Vor4qF6'g4+c7"H,hG"#0GG6RSHln3)U0NcJE6C;"fBJTc#C\#V,tN7RkMGlbN`=/gX"@98k%-ZN23SPo1S^s+ldG9W:YG.Z+;\obC4l-o$s;eLBH:>PoCKRYQ_#e@6*T;mjbDQNa&JW&=2WqtI>e%[d'G?M/jSDQ,ph9r]&I?0-KRa&5?mXtYnUoE4L$c8Y^I0/_nB6F4FqYcajHX!Z?<(WmsZE14<e->1WY:W4PkVNj4eMgX_Jnr\-<s^N['rniRl<Ki"dZIek-,R0U+;=JNhHtj2p@(<FYps`n0q_UcInai\<EDA-aiIa=,F++gF>#\7;CjScX0S,ff$\k$O7269=Ai"(^iN\Cc"/?YB4gIL3[]HkG-pdOP<Lm@pI)3rb[Y55Fllq1p`YjBjKJ)QI7$QJ-')"K'eQ"N`I+LDP]YW+'`,NS\OM!-R)m_&raOGM7k09cUW[)>j5-[G<kC_2NpJktetH\[VWoY:LeBk_[aU)kMZcQC]P_VOdXZAeP&B4A$Cnnd4\ti>^d\cHUAu.&9`].S(XTZd=7[YQ&@q%\8^o-k%$VMiKs*#,":@`LK1KOM4>)n?4M.4a(1[)S,srim=B=%WO^*Dt-qL@`Q8>$g:*6'p8%HQmj>)L]an5S5IY]q3&b1h?q`X)eRaSo:nJt+`86N5Lk_,kKWL#$nH'p/%_P9)A;R[[>ZHK9g8Yr"n_]dPW+"aOPY?SB9e-&&mkcEjL&+E7MVGVOn$94VeW1ltc0G9Ym$JGZIdEAR^^5/l/QHK=XCX3A(5oHa8<2kVJ\V&LAK,=PDJAZc`D@;=c!fi.301;WpkZCS=k\OOr2:HKFBA/s3WFrqI(A*!\HW.&9hcUj+BN#A`nZ1s.mdB[MHsOV!C&Gc1AOUcN4B\Be+#_oh3L\;0O1kV&H%VLE-g#LZHM4]]p1YtFA?5kmXnZ8Ah)h'lAQHJ0pI-@6\]CTRMs8ilVr*tDg).3Y"TWnPYMf82a<*[Ff-G4Gi,S=JRc4;E/>Z23@.G7fNkYb3@694iSBqNmT;b7`K2bp!P!6f^0-Ghj'of$BUU+uU_J>[\0\+M7#@3-U)M/atf!"gON$FRaHm<4)l-bl\\"ZNJROr5aF>"b9HRHPW)7c.h[0%n=5mRDnFLdAM~>endstream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 39.68504 741.874 cm
+q
+0.086275 0.215686 0.14902 rg
+n
+0 60 515.9055 -60 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 10 42 cm
+q
+BT
+1 0 0 1 0 2 Tm
+11 TL
+/F2 9 Tf
+1 1 1 rg
+(ECOPHERO \174 NON\055AGRICULTURAL \046 FINE\055CHEMICAL APPLICATIONS \050PAGE 2\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 10 21 cm
+q
+BT
+1 0 0 1 0 3.5 Tm
+18 TL
+/F2 14.5 Tf
+1 1 1 rg
+(Botanical Repellents\054 Pet Care \046 Fine\055Chemical Intermediates) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 10 7 cm
+q
+BT
+1 0 0 1 0 2.5 Tm
+11 TL
+/F1 8.5 Tf
+0.843137 0.937255 0.882353 rg
+(Nepetalactone \046 Nepetalactol\054 \050E\051\055beta\055Farnesene\054 Terpene\057Vitamin Precursors \046 Custom Chiral CDMO) Tj
+T*
+ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 45.68504 736.874 cm
+Q
+q
+1 0 0 1 45.68504 716.874 cm
+q
+BT
+1 0 0 1 0 2.5 Tm
+13 TL
+/F2 10.5 Tf
+0.086275 0.215686 0.14902 rg
+(3\056 DEET\055Free Botanical Repellents \046 Companion\055Animal Behavioral Actives) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.68504 691.474 cm
+q
+0.121569 0.160784 0.2 rg
+BT
+1 0 0 1 0 14.2 Tm
+/F1 8.2 Tf
+11.2 TL
+(Natural catnip and silver\055vine iridoids deliver clean\054 standardized performance compared with variable crude essential oils\054 supporting two) Tj
+T*
+(fast\055growing consumer formulation markets\072) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 39.68504 610.474 cm
+q
+0.176471 0.478431 0.309804 rg
+n
+0 78 515.9055 -26 re
+f*
+1 1 1 rg
+n
+0 52 515.9055 -26 re
+f*
+0.94902 0.968627 0.956863 rg
+n
+0 26 515.9055 -26 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 4.5 65 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2.1 Tm
+/F2 7.4 Tf
+9.5 TL
+(SN \057 CAS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 81.03543 65 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2.1 Tm
+/F2 7.4 Tf
+9.5 TL
+(Compound \050Formula \057 MW\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 185.9173 55.5 cm
+q
+BT
+1 0 0 1 0 11.6 Tm
+9.5 TL
+/F2 7.4 Tf
+1 1 1 rg
+(Catalog Spec \046) Tj
+T*
+(Storage) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 273.7913 65 cm
+q
+BT
+1 0 0 1 0 2.1 Tm
+9.5 TL
+/F2 7.4 Tf
+1 1 1 rg
+(Non\055Agricultural Applications \046 Formulation Value) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4.5 29.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F2 7.3 Tf
+0.086275 0.215686 0.14902 rg
+(EP00252) Tj
+T*
+(21651\05562\0557) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 81.03543 29.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(Nepetalactone) Tj
+T*
+(\050C10H14O2 \057 166\05622\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 185.9173 29.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(\076\075 95\0560\045 GC\055FID) Tj
+T*
+(Oil\054 2\0558 C\054 dark) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 273.7913 29.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(Botanical DEET\055free mosquito\054 fly \046 tick repellent R) Tj
+(\046) Tj
+(D\073 feline enrichment) Tj
+T*
+(sprays\054 toys \046 pet\055care behavioral products\073 niche herbal perfumery) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4.5 3.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F2 7.3 Tf
+0.086275 0.215686 0.14902 rg
+(EP00253) Tj
+T*
+(109215\05555\0556) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 81.03543 3.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(Nepetalactol) Tj
+T*
+(\050C10H16O2 \057 168\05624\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 185.9173 3.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(\076\075 95\0560\045 GC\055FID) Tj
+T*
+(Oil\054 2\0558 C\054 dark) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 273.7913 3.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(Silver\055vine key behavioral active for companion\055animal \050feline\051 care\073) Tj
+T*
+(natural mosquito\055repellent formulation research \046 analytical standards) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.780392 0.866667 0.819608 RG
+0.35 w
+n
+0 78 m
+515.9055 78 l
+S
+n
+0 0 m
+515.9055 0 l
+S
+n
+0 0 m
+0 78 l
+S
+n
+515.9055 0 m
+515.9055 78 l
+S
+n
+0 52 m
+515.9055 52 l
+S
+n
+0 26 m
+515.9055 26 l
+S
+n
+76.53543 0 m
+76.53543 78 l
+S
+n
+181.4173 0 m
+181.4173 78 l
+S
+n
+269.2913 0 m
+269.2913 78 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 45.68504 590.474 cm
+q
+BT
+1 0 0 1 0 2.5 Tm
+13 TL
+/F2 10.5 Tf
+0.086275 0.215686 0.14902 rg
+(4\056 Renewable Sesquiterpenes\054 Polymer Monomers \046 Synthesis Intermediates) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 39.68504 438.474 cm
+q
+0.176471 0.478431 0.309804 rg
+n
+0 149 515.9055 -26 re
+f*
+1 1 1 rg
+n
+0 123 515.9055 -35.5 re
+f*
+0.94902 0.968627 0.956863 rg
+n
+0 87.5 515.9055 -26 re
+f*
+1 1 1 rg
+n
+0 61.5 515.9055 -35.5 re
+f*
+0.94902 0.968627 0.956863 rg
+n
+0 26 515.9055 -26 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 4.5 136 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2.1 Tm
+/F2 7.4 Tf
+9.5 TL
+(SN \057 CAS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 81.03543 136 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 2.1 Tm
+/F2 7.4 Tf
+9.5 TL
+(Compound \050Formula \057 MW\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 191.5866 126.5 cm
+q
+BT
+1 0 0 1 0 11.6 Tm
+9.5 TL
+/F2 7.4 Tf
+1 1 1 rg
+(Catalog Spec \046) Tj
+T*
+(Storage) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 279.4606 136 cm
+q
+BT
+1 0 0 1 0 2.1 Tm
+9.5 TL
+/F2 7.4 Tf
+1 1 1 rg
+(Industrial \046 Fine\055Chemical Applications) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4.5 100.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F2 7.3 Tf
+0.086275 0.215686 0.14902 rg
+(EP00251) Tj
+T*
+(18794\05584\0558) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 81.03543 100.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(\050E\051\055beta\055Farnesene) Tj
+T*
+(\050C15H24 \057 204\05636\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 191.5866 100.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(\076\075 95\0560\045 GC\055FID) Tj
+T*
+(Liquid\054 2\0558 C\054 dark) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 279.4606 91 cm
+q
+BT
+1 0 0 1 0 21.2 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(Green\055woody fragrance note\073 sesquiterpene building block for cosmetic) Tj
+T*
+(emollients \050squalane\055type routes\051\054 terpene derivatives \046 specialty) Tj
+T*
+(elastomers\057resins) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4.5 65 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F2 7.3 Tf
+0.086275 0.215686 0.14902 rg
+(EP00246) Tj
+T*
+(115\05518\0554) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 81.03543 65 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(2\055Methyl\0553\055buten\0552\055ol \050MBO\051) Tj
+T*
+(\050C5H10O \057 86\05613\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 191.5866 65 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(\076\075 95\0560\045 GC\055FID) Tj
+T*
+(Liquid\054 2\0558 C\054 dark) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 279.4606 65 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(Key synthesis precursor for terpene aroma chemicals \050linalool\057citral) Tj
+T*
+(routes\051\054 Vitamin A \046 E chemistry\054 and fine\055chemical intermediates) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4.5 39 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F2 7.3 Tf
+0.086275 0.215686 0.14902 rg
+(EP00030) Tj
+T*
+(637\05569\0554) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 81.03543 29.5 cm
+q
+BT
+1 0 0 1 0 21.2 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(4\055Vinylanisole \057) Tj
+T*
+(p\055Methoxystyrene) Tj
+T*
+(\050C9H10O \057 134\05618\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 191.5866 39 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(\076\075 95\0560\045 GC\055FID) Tj
+T*
+(Liquid\054 2\0558 C) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 279.4606 29.5 cm
+q
+BT
+1 0 0 1 0 21.2 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(Functional monomer for controlled polymerization \046 specialty) Tj
+T*
+(coatings\057resists\073 synthetic building block for anise\057vanilla\057spice aroma) Tj
+T*
+(derivatives) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4.5 3.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F2 7.3 Tf
+0.086275 0.215686 0.14902 rg
+(EP00186) Tj
+T*
+(137\05532\0556) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 81.03543 3.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(2\055Methylbutan\0551\055ol) Tj
+T*
+(\050C5H12O \057 88\05615\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 191.5866 3.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(\076\075 95\0560\045 GC\055FID) Tj
+T*
+(Liquid\054 2\0558 C\054 dark) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 279.4606 3.5 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+9.5 TL
+/F1 7.3 Tf
+0.121569 0.160784 0.2 rg
+(FEMA 3998 fermented\057winey flavor \046 fragrance building block\073 ester) Tj
+T*
+(synthesis intermediate \046 specialty chiral\055chemistry reagent) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.780392 0.866667 0.819608 RG
+0.35 w
+n
+0 149 m
+515.9055 149 l
+S
+n
+0 0 m
+515.9055 0 l
+S
+n
+0 0 m
+0 149 l
+S
+n
+515.9055 0 m
+515.9055 149 l
+S
+n
+0 123 m
+515.9055 123 l
+S
+n
+0 87.5 m
+515.9055 87.5 l
+S
+n
+0 61.5 m
+515.9055 61.5 l
+S
+n
+0 26 m
+515.9055 26 l
+S
+n
+76.53543 0 m
+76.53543 149 l
+S
+n
+187.0866 0 m
+187.0866 149 l
+S
+n
+274.9606 0 m
+274.9606 149 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 45.68504 418.474 cm
+q
+BT
+1 0 0 1 0 2.5 Tm
+13 TL
+/F2 10.5 Tf
+0.086275 0.215686 0.14902 rg
+(5\056 Custom Chiral Synthesis\054 Analytical Reference Standards \046 NDA Qualification) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.68504 325.874 cm
+q
+BT
+1 0 0 1 0 81.4 Tm
+11.2 TL
+/F2 8.2 Tf
+0.121569 0.160784 0.2 rg
+(\055 Specialized Reaction Platform\072) Tj
+/F1 8.2 Tf
+( Double\055bond geometry \050Z\057E\051 control\054 chiral synthesis\054 flow chemistry\054 biocatalysis\054 low\055temperature) Tj
+T*
+(synthesis\054 high\055pressure chemistry\054 and photochemistry\056) Tj
+T*
+/F2 8.2 Tf
+(\055 Analytical \046 Reference Standards\072) Tj
+/F1 8.2 Tf
+( High\055purity catalog lactones\054 epoxides\054 spiroacetals\054 aldehydes\054 and esters supplied with lot\055specific) Tj
+T*
+(GC\055FID COAs for QC laboratories and universities\056) Tj
+T*
+/F2 8.2 Tf
+(\055 Seamless R) Tj
+(\046) Tj
+(D\055to\055Plant Transfer\072) Tj
+/F1 8.2 Tf
+( Same 26\055person R) Tj
+(\046) Tj
+(D team \0502 PhDs\054 24 BSc chemists\051 manages route development through pilot) Tj
+T*
+(scale\055up and commercial manufacturing across our Chongqing and Weifang group production bases plus Hanzhong partner facility\056) Tj
+T*
+/F2 8.2 Tf
+(\055 NDA Protection\072) Tj
+/F1 8.2 Tf
+( Custom customer formulations and proprietary isomer specifications are handled strictly under NDA and kept outside) Tj
+T*
+(the public catalog\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 45.68504 317.874 cm
+Q
+q
+1 0 0 1 45.68504 316.274 cm
+q
+0.6 w
+1 J
+0.780392 0.866667 0.819608 RG
+n
+0 0 m
+503.9055 0 l
+S
+Q
+Q
+q
+1 0 0 1 45.68504 311.274 cm
+Q
+q
+1 0 0 1 39.68504 254.474 cm
+q
+0.94902 0.968627 0.956863 rg
+n
+0 56.8 515.9055 -56.8 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 8 6 cm
+q
+BT
+1 0 0 1 0 36.6 Tm
+11.2 TL
+/F2 8.2 Tf
+0.121569 0.160784 0.2 rg
+(Request Evaluation Samples\054 COA\057TDS Packs or Custom F) Tj
+(\046) Tj
+(F \057 Fine\055Chemical Quotes) Tj
+/F1 8.2 Tf
+T*
+(Web\072 https\072\057\057ecophero\056com\057product \174 Custom Synthesis\072 https\072\057\057ecophero\056com\057technical\057service) Tj
+T*
+<456d61696c3a2065636f706865726f406a6f6f652e636f6d207c2054656c3a202b38362d32332d363133392d38303631> Tj
+T*
+<4e6f2e203139362c2042656962696e2031737420526f61642c204c69616e676a69616e67204e657720417265612c2043686f6e6771696e67203430303032352c204368696e61> Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.176471 0.478431 0.309804 RG
+0.7 w
+n
+0 56.8 m
+515.9055 56.8 l
+S
+n
+0 0 m
+515.9055 0 l
+S
+n
+0 0 m
+0 56.8 l
+S
+n
+515.9055 0 m
+515.9055 56.8 l
+S
+Q
+Q
+Q
+
+endstream
 endobj
 xref
-0 11
+0 12
 0000000000 65535 f 
-0000000073 00000 n 
-0000000114 00000 n 
-0000000221 00000 n 
-0000000333 00000 n 
-0000000536 00000 n 
-0000000740 00000 n 
-0000000808 00000 n 
-0000001212 00000 n 
-0000001277 00000 n 
-0000006048 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000148 00000 n 
+0000000347 00000 n 
+0000005119 00000 n 
+0000005160 00000 n 
+0000005267 00000 n 
+0000005379 00000 n 
+0000005579 00000 n 
+0000009138 00000 n 
+0000009606 00000 n 
 trailer
 <<
-/ID 
-[<78e9a51207d8632871c61d3155b91687><78e9a51207d8632871c61d3155b91687>]
-% ReportLab generated PDF document -- digest (http://www.reportlab.com)
-
-/Info 7 0 R
-/Root 6 0 R
-/Size 11
+/Size 12
+/Root 1 0 R
+/Info 10 0 R
+/ID [ <78e9a51207d8632871c61d3155b91687> <78e9a51207d8632871c61d3155b91687> ]
 >>
 startxref
-9607
+20318
 %%EOF

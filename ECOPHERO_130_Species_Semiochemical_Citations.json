@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewedAt": "2026-12-15",
+  "reviewedAt": "2026-12-30",
   "scopeNote": "Exact compound-species relationships only. No formulation ratio, loading, release rate, field lifetime, or regulatory claim is inferred.",
   "insects": [
     {
@@ -45,7 +45,8 @@
           "compound": "(Z)-10-Tetradecenyl acetate",
           "sourceTitle": "Isolation, identification, synthesis, and field evaluation of the sex pheromone of the Brazilian population of Spodoptera frugiperda",
           "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16739025/",
-          "sourceIdentifier": "PMID 16739025; DOI 10.1007/s10886-006-9048-5"
+          "sourceIdentifier": "PMID 16739025; DOI 10.1007/s10886-006-9048-5",
+          "note": "In gland extracts from Brazilian Spodoptera frugiperda, (Z)-10-tetradecenyl acetate was only a trace constituent and did not elicit an antennal response (Batista-Pereira et al., 2006)."
         },
         {
           "productSn": "EP00014",
@@ -858,13 +859,6 @@
         {
           "productSn": "EP00123",
           "compound": "(E,Z)-7,9-Dodecadienyl acetate",
-          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
-          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
-          "sourceIdentifier": "2026-07-26 edition, p. 103; Lobesia botrana entry"
-        },
-        {
-          "productSn": "EP00099",
-          "compound": "(9Z)-Dodecen-1-ol Acetate",
           "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
           "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
           "sourceIdentifier": "2026-07-26 edition, p. 103; Lobesia botrana entry"
@@ -2139,13 +2133,6 @@
       "latinName": "Cnephasia pumicana",
       "evidence": [
         {
-          "productSn": "EP00099",
-          "compound": "(Z)-9-Dodecenyl acetate",
-          "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
-          "sourceUrl": "https://lepipheromone.sakura.ne.jp/pheromone_list/List_of_Sex_Pheromones_in_English_20260726.pdf",
-          "sourceIdentifier": "2026-07-26 edition, p. 70; Cnephasia pumicana entry"
-        },
-        {
           "productSn": "EP00119",
           "compound": "(E)-9-Dodecen-1-yl acetate",
           "sourceTitle": "AndoLab List of Lepidopteran Sex Pheromones and Attractants",
@@ -2378,19 +2365,6 @@
           "sourceTitle": "(Z,Z)-6,9-Nonadecadien-3-one and (Z,Z,Z)-3,6,9-nonadecatriene: identification and synthesis of sex pheromone components of Peribatodes rhomboidaria",
           "sourceUrl": "https://doi.org/10.1016/S0040-4039(00)61895-6",
           "sourceIdentifier": "DOI 10.1016/S0040-4039(00)61895-6"
-        }
-      ]
-    },
-    {
-      "id": 372,
-      "latinName": "Amyelois transitella",
-      "evidence": [
-        {
-          "productSn": "EP00109",
-          "compound": "(Z,Z)-11,13-Hexadecadienal",
-          "sourceTitle": "Unusual pheromone chemistry in the navel orangeworm: novel sex attractants and a behavioral antagonist",
-          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15668783/",
-          "sourceIdentifier": "PMID 15668783; DOI 10.1007/s00114-004-0598-5"
         }
       ]
     },
